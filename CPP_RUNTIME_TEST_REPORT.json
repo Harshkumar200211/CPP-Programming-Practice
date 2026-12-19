@@ -1,0 +1,73 @@
+{
+  "total": 11,
+  "passed": 11,
+  "failed": [],
+  "tests": [
+    {
+      "program": "001_Hello_World",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Hello World"
+    },
+    {
+      "program": "021_Arithmetic_Operators",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Add=26\nSubtract=14\nMultiply=120\nDivide=3\nRemainder=2"
+    },
+    {
+      "program": "032_Even_Odd",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Enter number: Even"
+    },
+    {
+      "program": "032_Even_Odd",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Enter number: Odd"
+    },
+    {
+      "program": "051_Multiplication_Table",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Enter a number or range: 5 x1=5\n5 x2=10\n5 x3=15\n5 x4=20\n5 x5=25\n5 x6=30\n5 x7=35\n5 x8=40\n5 x9=45\n5 x10=50"
+    },
+    {
+      "program": "096_Display_Array",
+      "passed": true,
+      "exit_code": 0,
+      "output": "10 20 30 40 50"
+    },
+    {
+      "program": "111_String_Input_Output",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Enter name: You entered:Harsh"
+    },
+    {
+      "program": "129_Add_Using_Function",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Enter function input values: Sum=20"
+    },
+    {
+      "program": "141_Factorial_Recursion",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Enter a number between 0 and 20: 120"
+    },
+    {
+      "program": "167_Student_Record",
+      "passed": true,
+      "exit_code": 0,
+      "output": "Enter roll number, name and marks: Roll=101 Name=Harsh Marks=88.50"
+    },
+    {
+      "program": "198_Bubble_Sort",
+      "passed": true,
+      "exit_code": 0,
+      "output": "1 2 4 5 8"
+    }
+  ]
+}
