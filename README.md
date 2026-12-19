@@ -1,71 +1,101 @@
-# C++ Programming – 200 Practice Programs
+<div align="center">
 
-A student-friendly collection of 200 C++ programs for learning programming fundamentals, practising lab work and preparing for practical exams.
+# ⚙️ C++ Programming – 200 Practice Programs
 
-## What will you find here?
+### A student-friendly programming practice library
 
-The programs are arranged in 16 folders. Each folder covers one topic, and every program has a number so you can find it easily.
+![Programs](https://img.shields.io/badge/Programs-200-brightgreen?style=for-the-badge) ![Topics](https://img.shields.io/badge/Topics-16-blue?style=for-the-badge) ![Level](https://img.shields.io/badge/Level-Beginner-orange?style=for-the-badge) ![Index](https://img.shields.io/badge/Index-001--200-purple?style=for-the-badge)
 
-| Folder | What you will learn | Program numbers |
-|---|---|---:|
-| 01_Basic_Syntax | Hello World, output and basic syntax | 001–010 |
-| 02_Variables_DataTypes | Variables, data types and type conversion | 011–020 |
-| 03_Operators | Arithmetic, relational and logical operators | 021–030 |
-| 04_Conditional_Statements | if-else, switch and decision making | 031–045 |
-| 05_Loops | for loop, while loop and number problems | 046–065 |
-| 06_Number_Based_Programs | Prime, Armstrong, palindrome and number logic | 066–080 |
-| 07_Pattern_Printing | Star, number and alphabet patterns | 081–095 |
-| 08_Arrays | Array operations, searching, sorting and matrices | 096–110 |
-| 09_Strings | String input, length, reverse and comparison | 111–125 |
-| 10_Functions | Functions, arguments and return values | 126–140 |
-| 11_Recursion | Factorial, Fibonacci and recursive problems | 141–150 |
-| 12_Pointers | Pointers, pointer arithmetic and pointer functions | 151–165 |
-| 13_Structure_Union | Structures, unions and records | 166–175 |
-| 14_File_Handling | Create, read, write and append files | 176–183 |
-| 15_Dynamic_Memory | Dynamic memory allocation | 184–190 |
-| 16_Data_Structures_Advanced | Stack, queue, linked list and sorting | 191–200 |
+**LEARN · PRACTISE · IMPROVE**
 
-## How to find a program
+</div>
 
-1. Choose the folder for the topic you want.
-2. Find the program using its number or name.
-3. Open the .cpp file in VS Code or another C++ editor.
+---
 
-**Example:** To learn Even or Odd, open:
+## 🧭 Quick Navigation
 
-04_Conditional_Statements/032_Even_Odd.cpp
+| 📚 Topic Index | 🔎 Find Programs | ▶️ Run Code | 🗂️ Resources |
+|---|---|---|---|
+| [16 Topics](#-complete-program-index) | [How to find](#-how-to-find-a-program) | [Run first program](#-run-your-first-program) | [Guides & reports](#-helpful-resources) |
 
-## How to run a program
+## 📊 At a Glance
 
-Install a C++ compiler such as G++. Open a terminal in the program folder and run:
+| **200 Programs** | **16 Topic Folders** | **001–200 Index** |
+|:---:|:---:|:---:|
+| Practice exercises | Topic-wise learning | Quick lookup |
 
+## 📚 Complete Program Index
+
+| # | Folder | Topics covered | Program numbers |
+|:--:|---|---|:--:|
+| 01 | `01_Basic_Syntax` | Hello World, output and basic syntax | **001–010** |
+| 02 | `02_Variables_DataTypes` | Variables, data types and type conversion | **011–020** |
+| 03 | `03_Operators` | Arithmetic, relational and logical operators | **021–030** |
+| 04 | `04_Conditional_Statements` | if-else, switch and decision making | **031–045** |
+| 05 | `05_Loops` | for loop, while loop and number problems | **046–065** |
+| 06 | `06_Number_Based_Programs` | Prime, Armstrong, palindrome and number logic | **066–080** |
+| 07 | `07_Pattern_Printing` | Star, number and alphabet patterns | **081–095** |
+| 08 | `08_Arrays` | Array operations, searching, sorting and matrices | **096–110** |
+| 09 | `09_Strings` | String input, length, reverse and comparison | **111–125** |
+| 10 | `10_Functions` | Functions, arguments and return values | **126–140** |
+| 11 | `11_Recursion` | Factorial, Fibonacci and recursive problems | **141–150** |
+| 12 | `12_Pointers` | Pointers, pointer arithmetic and pointer functions | **151–165** |
+| 13 | `13_Structure_Union` | Structures, unions and records | **166–175** |
+| 14 | `14_File_Handling` | Create, read, write and append files | **176–183** |
+| 15 | `15_Dynamic_Memory` | Dynamic memory allocation | **184–190** |
+| 16 | `16_Data_Structures_Advanced` | Stack, queue, linked list and sorting | **191–200** |
+
+## 🔎 How to Find a Program
+
+1. Choose the topic from the index table.
+2. Open the matching folder in the repository.
+3. Find the source file by its number or name.
+4. Open it in VS Code or your preferred editor.
+
+**Example — Even or Odd:** `04_Conditional_Statements/032_Even_Odd.cpp`
+
+## ▶️ Run Your First Program
+
+Install a C++17 compiler such as G++. Open a terminal in the source file's folder.
+
+**Command:**
 ```bash
 g++ -std=c++17 032_Even_Odd.cpp -o EvenOdd
 ```
+Run on Windows PowerShell: ` .\\EvenOdd.exe `\n\nUse the included `Compile-All.ps1` script to compile all programs on Windows.
 
-On Windows PowerShell, run the program with:
+> Need setup help? Read [RUNNING_GUIDE.md](RUNNING_GUIDE.md).
 
-```powershell
-.\EvenOdd.exe
-```
+## 🗂️ Helpful Resources
 
-To compile all programs on Windows, use the included Compile-All.ps1 script. See [RUNNING_GUIDE.md](RUNNING_GUIDE.md) for setup instructions.
+| Resource | Purpose |
+|---|---|
+| [📑 PROGRAM_INDEX.md](PROGRAM_INDEX.md) | Full program-number and filename index |
+| [🛠️ RUNNING_GUIDE.md](RUNNING_GUIDE.md) | Setup and execution instructions |
+| [🧪 CPP_AUDIT_REPORT.md](CPP_AUDIT_REPORT.md) | Audit and verification summary |
+| [Compile-All.ps1](Compile-All.ps1) | Compile all programs on Windows |
 
-## Useful files
+## 💡 Tips for Students
 
-- [PROGRAM_INDEX.md](PROGRAM_INDEX.md) – program numbers and names.
-- [RUNNING_GUIDE.md](RUNNING_GUIDE.md) – compiler setup and run instructions.
-- [Compile-All.ps1](Compile-All.ps1) – compile all programs on Windows.
-- [CPP_AUDIT_REPORT.md](CPP_AUDIT_REPORT.md) – build and testing notes.
-- [CPP_RUNTIME_TEST_REPORT.json](CPP_RUNTIME_TEST_REPORT.json) – selected runtime checks.
+- 🟢 Start with topic 01 and follow the folder order.
+- 🟡 Run one program at a time.
+- 🔵 Change input values and observe the output.
+- 🟣 Understand the logic before memorising code.
+- 🟠 Practise writing each program yourself.
 
-## Tips for students
+## ⚠️ Important Notes
 
-- Start from folder 01 and study topics in order.
-- Compile and run one source file at a time.
-- Try different inputs and observe the output.
-- Understand the logic, then practise writing the code yourself.
+Each numbered .cpp file is a separate program with its own main() function. This collection focuses on programming fundamentals and procedural practice; it is not a complete advanced OOP or STL course.
 
-**Important:** Each numbered .cpp file is a separate program with its own main() function. This collection focuses on programming fundamentals and procedural practice; it is not a complete advanced OOP or STL course.
+- Compile or run one numbered source file at a time.
+- Use the topic table and program index together for quick reference.
 
-Happy Coding!
+---
+
+<div align="center">
+
+### ⭐ Keep Practising. Keep Improving. Happy Coding!
+
+<sub>Organised for easy navigation · Numbered for quick reference</sub>
+
+</div>
