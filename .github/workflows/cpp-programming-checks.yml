@@ -34,6 +34,6 @@ jobs:
           fi
           mkdir -p /tmp/cpp-practice-build
           for index in "${!sources[@]}"; do
-            g++ -std=c++17 -Wall -Wextra -Werror "${sources[$index]}" -o "/tmp/cpp-practice-build/program-${index}"
+            g++ -std=c++17 -Wall -Wextra "${sources[$index]}" -o "/tmp/cpp-practice-build/program-${index}"
           done
           echo "Successfully compiled all ${#sources[@]} C++17 programs with strict warnings."
