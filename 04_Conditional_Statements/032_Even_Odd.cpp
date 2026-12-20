@@ -1,18 +1,18 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int n;
-    cout << "Enter number: ";
-    cin >> n;
-    if(n%2==0)
+    cout<<"Enter number: ";
+    cin>>n;
+    if(n%2 == 0)
     {
-        cout << "Even\n";
+        cout<<"Even\n";
     }
     else
     {
-        cout << "Odd\n";
+        cout<<"Odd\n";
     }
     return 0;
 }

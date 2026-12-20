@@ -1,45 +1,45 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 #define SIZE 5
 int main()
 {
     int i;
-    int q[SIZE],front=0,rear=-1,ch,v;
+    int q[SIZE],front = 0,rear = -1,ch,v;
     do
     {
-        cout << "1.Enqueue 2.Dequeue 3.Display 0.Exit: ";
-        cin >> ch;
-        if(ch==1)
+        cout<<"1.Enqueue 2.Dequeue 3.Display 0.Exit: ";
+        cin>>ch;
+        if(ch == 1)
         {
-            if(rear==SIZE-1)
+            if(rear == SIZE-1)
             {
-                puts("Queue full");
+                cout<<"Queue full"<<endl;
             }
             else
             {
-                cin >> v;
-                q[++rear]=v;
+                cin>>v;
+                q[++rear] = v;
             }
         }
-        else if(ch==2)
+        else if(ch == 2)
         {
-            if(front>rear)
+            if(front > rear)
             {
-                puts("Queue empty");
+                cout<<"Queue empty"<<endl;
             }
             else
             {
-                cout << "Removed=" << q[front++] << "\n";
+                cout<<"Removed = "<<q[front++]<<"\n";
             }
         }
-        else if(ch==3)
+        else if(ch == 3)
         {
-            for(i=front;i<=rear;i++)
+            for(i = front; i <= rear; i++)
             {
-                cout << q[i] << " ";
+                cout<<q[i]<< " ";
             }
-            cout << "\n";
+            cout<<"\n";
         }
     }while(ch!=0);
     return 0;

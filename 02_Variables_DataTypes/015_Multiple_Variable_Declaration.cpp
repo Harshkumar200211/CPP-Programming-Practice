@@ -1,10 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
 
 int main()
 {
-    int a=10,b=20,c=30;
-    cout << a << b << c << "\n";
+    int a = 10,b = 20,c = 30;
+    cout<<a<<b<<c<<"\n";
     return 0;
 }

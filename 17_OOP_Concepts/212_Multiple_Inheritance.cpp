@@ -1,4 +1,33 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
-class Printer { public: void print() const { cout << "Printing" << endl; } }; class Scanner { public: void scan() const { cout << "Scanning" << endl; } }; class Machine : public Printer, public Scanner {};
-int main() { Machine m; m.print(); m.scan(); return 0; }
+
+class Printer
+{
+public:
+    void print()
+    {
+        cout<<"Printing"<<endl;
+    }
+};
+
+class Scanner
+{
+public:
+    void scan()
+    {
+        cout<<"Scanning";
+    }
+};
+
+class Machine : public Printer, public Scanner
+{
+};
+
+int main()
+{
+    Machine m1;
+    m1.print();
+    m1.scan();
+
+    return 0;
+}

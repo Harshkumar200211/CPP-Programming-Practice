@@ -1,34 +1,64 @@
-﻿# C++ Programming Practice with OOP — Quality Audit
+# C++ Programming Practice with OOP — Final Quality Audit
 
-**Final status: verified.**
+**Status: verified and reformatted for classroom teaching.**
 
 ## Source inventory
-- 220 standalone `.cpp` programs across 17 topic folders.
-- Programs 001–200: C++ fundamentals, algorithms, arrays, strings, functions, recursion, pointers, structures, file handling, dynamic memory and data structures.
-- Programs 201–220: dedicated object-oriented programming examples.
-- All 220 source files contain `main()` and have unique sequential numbers.
-- No `printf()` or `scanf()` calls remain in the C++ source files. Console input/output uses `std::cin` and `std::cout`.
 
-## Compiler verification
-- Compiler: MinGW G++ 6.3.0.
-- Standard: C++17.
+- 220 standalone `.cpp` programs in 17 topic folders.
+- Programs 001–200 cover C++ fundamentals, operators, conditions, loops, number logic, patterns, arrays, strings, functions, recursion, pointers, structures, file handling, dynamic memory and data structures.
+- Programs 201–220 are dedicated OOP examples.
+- All 220 files have `main()` and complete sequential numbering.
+- All 220 files contain `using namespace std;`.
+
+## Classroom style
+
+The source style was checked against 18 saved posts in the `@cppbyharshsir` Telegram channel (available archive through 18 December 2026):
+
+- `#include<iostream>` and `using namespace std;`.
+- Four-space indentation and braces on separate lines.
+- One statement per line and blank lines between logical sections.
+- Spaces around assignments and comparison operators.
+- `cout<<` and `cin>>` stream syntax, including `cout<<i<< " ";`.
+- Beginner-readable class and function layouts.
+
+## C++ language cleanup
+
+- Removed all `cstdio` and `stdio.h` includes.
+- Removed all `printf`, `scanf`, `fgets`, `puts`, `putchar` and other C stdio calls.
+- Replaced file handling with `ifstream` and `ofstream`.
+- Replaced `malloc`, `calloc`, `realloc` and `free` with C++ `new` and `delete`.
+- Dynamic memory and linked-list programs use C++ allocation/deallocation.
+- Corrected the circular queue display loop so it terminates after the last element.
+
+## Build verification
+
+- Compiler: MinGW G++.
+- Language standard: C++17.
 - Strict flags: `-Wall -Wextra -Werror`.
-- Full executable build: 200/200 fundamentals and 20/20 OOP programs passed.
-- Final strict syntax-only audit after standard-header cleanup: **220/220 passed**.
-- Build output: `Build/<TopicFolder>/` (220 executables).
+- Full source build: 220/220 passed.
+- Rewritten dynamic-memory and linked-list programs: 13/13 recompiled successfully after the final revisions.
+- Current Build folder contains exactly 220 executables.
 
 ## Runtime verification
-- 30 representative runtime scenarios passed: 10 fundamentals and all 20 OOP examples.
-- Report: `CPP_RUNTIME_TEST_REPORT.json`.
 
-## OOP coverage
-Class and object, encapsulation, default/parameterized/copy constructors, destructor, static members, friend function, single/multilevel/hierarchical/multiple inheritance, function overloading, operator overloading, runtime polymorphism, abstract class, method overriding, composition, class templates and exception handling.
+- 51/51 runtime scenarios passed.
+- Coverage includes fundamentals, all 20 OOP programs, dynamic memory, linked lists, circular queue and file handling.
+- Detailed results: `CPP_RUNTIME_TEST_REPORT.json`.
 
-## VS Code setup
-- `.vscode/tasks.json` uses `g++.exe`, C++17 and strict warnings.
-- Active-file build output is stored under `Build`.
-- `Compile-All.ps1` builds the full library.
-- `Audit-Structure.ps1` checks source inventory and structural rules.
+## Structural verification
 
-## Scope note
-The first 200 programs are fundamentals written as C++ programs using stream-based console I/O; the dedicated OOP curriculum is in `17_OOP_Concepts`. Some low-level demonstrations intentionally retain standard C-compatible facilities such as `FILE` or dynamic allocation to teach those specific concepts, but they compile as C++17.
+- 220 source files; 17 topic folders; 20 OOP files.
+- Missing `main()`: 0.
+- Missing `using namespace std;`: 0.
+- C stdio calls: 0.
+- C memory allocation calls: 0.
+- Stream-operator spacing issues: 0.
+- Source lines over 120 characters: 0.
+- Detailed results: `CPP_STRUCTURAL_AUDIT.json`.
+
+## VS Code
+
+- `.vscode/tasks.json` builds the active file with C++17 and strict warnings.
+- `Compile-All.ps1` builds all programs into `Build/<TopicFolder>/`.
+- `Audit-Structure.ps1` checks source inventory and classroom style.
+- `PROGRAM_INDEX.md` lists all 220 programs.

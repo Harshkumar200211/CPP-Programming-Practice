@@ -1,53 +1,63 @@
-#include <iostream>
-#include <cstdio>
-#include <cstdlib>
+#include<iostream>
 using namespace std;
+
 struct Node
 {
     int data;
-    struct Node*next;
+    Node* next;
 };
+
 int main()
 {
     int i;
-    struct Node*head=NULL,*tail=NULL;
-    int n,x;
-    cout << "Enter input values: ";
-    cin >> n;
-    if(n<0 || n>100)
+    int n, x;
+    Node* head = nullptr;
+    Node* tail = nullptr;
+
+    cout<<"Enter number of nodes: ";
+    cin>>n;
+
+    if(n < 0 || n > 100)
     {
+        cout<<"Invalid number of nodes";
         return 1;
     }
-    for(i=0;i<n;i++)
+
+    cout<<"Enter node values: ";
+
+    for(i = 0; i < n; i++)
     {
-        cin >> x;
-        struct Node*p=static_cast<Node*>(malloc(sizeof(*p)));
-        if(!p)
+        cin>>x;
+
+        Node* p = new Node;
+        p->data = x;
+        p->next = nullptr;
+
+        if(head == nullptr)
         {
-            return 1;
-        }
-        p->data=x;
-        p->next=NULL;
-        if(!head)
-        {
-            head=p;
+            head = p;
         }
         else
         {
-            tail->next=p;
+            tail->next = p;
         }
-        tail=p;
+
+        tail = p;
     }
-    for(struct Node*p=head;p;p=p->next)
+
+    cout<<"Linked list: ";
+
+    for(Node* p = head; p != nullptr; p = p->next)
     {
-        cout << p->data << " ";
+        cout<<p->data<< " ";
     }
-    cout << "\n";
-    while(head)
+
+    while(head != nullptr)
     {
-        struct Node*t=head;
-        head=head->next;
-        free(t);
+        Node* temp = head;
+        head = head->next;
+        delete temp;
     }
+
     return 0;
 }

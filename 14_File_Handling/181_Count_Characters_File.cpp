@@ -1,20 +1,28 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
+#include<fstream>
 using namespace std;
+
 int main()
 {
-    FILE*fp=fopen("sample.txt","r");
-    if(!fp)
+    ifstream file("sample.txt");
+
+    if(!file)
     {
+        cout<<"Unable to open file";
         return 1;
     }
-    long count=0;
-    int ch;
-    while((ch=fgetc(fp))!=EOF)
+
+    int count = 0;
+    char ch;
+
+    while(file.get(ch))
     {
         count++;
     }
-    fclose(fp);
-    cout << "Characters=" << count << "\n";
+
+    file.close();
+
+    cout<<"Characters: "<<count;
+
     return 0;
 }

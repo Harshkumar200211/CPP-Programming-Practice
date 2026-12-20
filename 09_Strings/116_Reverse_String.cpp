@@ -1,18 +1,18 @@
-#include <iostream>
-#include <cstdio>
-#include <cstring>
+#include<iostream>
+#include<cstring>
 using namespace std;
+
 int main()
 {
     int i;
     char s[100];
-    cout << "Enter string input: ";
-    fgets(s,sizeof(s),stdin);
-    size_t n=strcspn(s,"\n");
-    for(i=(int)n-1;i>=0;i--)
+    cout<<"Enter string input: ";
+    cin.getline(s, sizeof(s));
+    size_t n = strcspn(s,"\n");
+    for(i = (int)n-1; i >= 0; i--)
     {
-        putchar(s[i]);
+        cout<<s[i];
     }
-    putchar('\n');
+    cout<<'\n';
     return 0;
 }

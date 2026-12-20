@@ -1,19 +1,19 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i;
-    int n,sum=0;
-    cout << "Enter a number: ";
-    cin >> n;
-    for(i=1;i<=n/2;i++)
+    int n,sum = 0;
+    cout<<"Enter a number: ";
+    cin>>n;
+    for(i = 1; i <= n/2; i++)
     {
-        if(n%i==0)
+        if(n%i == 0)
         {
             sum+=i;
         }
     }
-    cout << (n > 0 && sum > n ? "Abundant" : "Not abundant") << "\n";
+    cout<<(n > 0 && sum > n ? "Abundant" : "Not abundant")<<"\n";
     return 0;
 }

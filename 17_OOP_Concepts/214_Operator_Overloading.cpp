@@ -1,4 +1,37 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
-class Distance { int meters; public: Distance(int m) : meters(m) {} Distance operator+(const Distance& other) const { return Distance(meters + other.meters); } void show() const { cout << meters << " meters" << endl; } };
-int main() { Distance a(12), b(8); Distance total = a + b; total.show(); return 0; }
+
+class Distance
+{
+private:
+    int meters;
+
+public:
+    Distance(int m)
+    {
+        meters = m;
+    }
+
+    Distance operator+(Distance d)
+    {
+        Distance temp(0);
+        temp.meters = meters + d.meters;
+        return temp;
+    }
+
+    void show()
+    {
+        cout<<"Total distance: "<<meters<<" meters";
+    }
+};
+
+int main()
+{
+    Distance d1(12);
+    Distance d2(8);
+    Distance d3 = d1 + d2;
+
+    d3.show();
+
+    return 0;
+}

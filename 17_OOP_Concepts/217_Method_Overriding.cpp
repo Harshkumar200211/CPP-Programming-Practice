@@ -1,4 +1,31 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
-class Base { public: virtual void display() const { cout << "Base class" << endl; } virtual ~Base() {} }; class Derived : public Base { public: void display() const override { cout << "Derived class" << endl; } };
-int main() { Derived d; d.display(); return 0; }
+
+class Father
+{
+public:
+    virtual void show()
+    {
+        cout<<"This is Father class"<<endl;
+    }
+};
+
+class Son : public Father
+{
+public:
+    void show() override
+    {
+        cout<<"This is Son class";
+    }
+};
+
+int main()
+{
+    Father* f1;
+    Son s1;
+
+    f1 = &s1;
+    f1->show();
+
+    return 0;
+}

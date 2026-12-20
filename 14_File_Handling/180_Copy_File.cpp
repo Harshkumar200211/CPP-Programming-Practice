@@ -1,26 +1,36 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
+#include<fstream>
 using namespace std;
+
 int main()
 {
-    FILE*src=fopen("sample.txt","rb");
-    if(!src)
+    ifstream source("sample.txt", ios::binary);
+
+    if(!source)
     {
+        cout<<"Unable to open source file";
         return 1;
     }
-    FILE*dst=fopen("copy.txt","wb");
-    if(!dst)
+
+    ofstream destination("copy.txt", ios::binary);
+
+    if(!destination)
     {
-        fclose(src);
+        cout<<"Unable to create destination file";
         return 1;
     }
-    int ch;
-    while((ch=fgetc(src))!=EOF)
+
+    char ch;
+
+    while(source.get(ch))
     {
-        fputc(ch,dst);
+        destination.put(ch);
     }
-    fclose(src);
-    fclose(dst);
-    puts("File copied");
+
+    source.close();
+    destination.close();
+
+    cout<<"File copied";
+
     return 0;
 }

@@ -1,13 +1,13 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i;
-    for(i=2;i<=50;i+=2)
+    for(i = 2; i <= 50; i+= 2)
     {
-        cout << i << " ";
+        cout<<i<< " ";
     }
-    cout << "\n";
+    cout<<"\n";
     return 0;
 }

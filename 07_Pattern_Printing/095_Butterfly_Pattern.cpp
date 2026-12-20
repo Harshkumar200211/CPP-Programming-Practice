@@ -1,41 +1,41 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i,j,s;
-    int n=5;
-    for(i=1;i<=n;i++)
+    int n = 5;
+    for(i = 1; i <= n; i++)
     {
-        for(j=1;j<=i;j++)
+        for(j = 1; j <= i; j++)
         {
-            cout << "*";
+            cout<<"*";
         }
-        for(s=1;s<=2*(n-i);s++)
+        for(s = 1; s <= 2*(n-i); s++)
         {
-            cout << " ";
+            cout<< " ";
         }
-        for(j=1;j<=i;j++)
+        for(j = 1; j <= i; j++)
         {
-            cout << "*";
+            cout<<"*";
         }
-        cout << "\n";
+        cout<<"\n";
     }
-    for(i=n;i>=1;i--)
+    for(i = n; i >= 1; i--)
     {
-        for(j=1;j<=i;j++)
+        for(j = 1; j <= i; j++)
         {
-            cout << "*";
+            cout<<"*";
         }
-        for(s=1;s<=2*(n-i);s++)
+        for(s = 1; s <= 2*(n-i); s++)
         {
-            cout << " ";
+            cout<< " ";
         }
-        for(j=1;j<=i;j++)
+        for(j = 1; j <= i; j++)
         {
-            cout << "*";
+            cout<<"*";
         }
-        cout << "\n";
+        cout<<"\n";
     }
     return 0;
 }

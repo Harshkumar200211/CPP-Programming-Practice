@@ -1,45 +1,45 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 #define SIZE 5
 int main()
 {
     int i;
-    int stack[SIZE],top=-1,choice,value;
+    int stack[SIZE],top = -1,choice,value;
     do
     {
-        cout << "1.Push 2.Pop 3.Display 0.Exit: ";
-        cin >> choice;
-        if(choice==1)
+        cout<<"1.Push 2.Pop 3.Display 0.Exit: ";
+        cin>>choice;
+        if(choice == 1)
         {
-            if(top==SIZE-1)
+            if(top == SIZE-1)
             {
-                puts("Overflow");
+                cout<<"Overflow"<<endl;
             }
             else
             {
-                cin >> value;
-                stack[++top]=value;
+                cin>>value;
+                stack[++top] = value;
             }
         }
-        else if(choice==2)
+        else if(choice == 2)
         {
-            if(top==-1)
+            if(top == -1)
             {
-                puts("Underflow");
+                cout<<"Underflow"<<endl;
             }
             else
             {
-                cout << "Popped=" << stack[top--] << "\n";
+                cout<<"Popped = "<<stack[top--]<<"\n";
             }
         }
-        else if(choice==3)
+        else if(choice == 3)
         {
-            for(i=top;i>=0;i--)
+            for(i = top; i >= 0; i--)
             {
-                cout << stack[i] << " ";
+                cout<<stack[i]<< " ";
             }
-            cout << "\n";
+            cout<<"\n";
         }
     }while(choice!=0);
     return 0;

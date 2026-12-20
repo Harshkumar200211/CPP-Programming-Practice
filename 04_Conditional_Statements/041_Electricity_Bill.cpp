@@ -1,29 +1,29 @@
-#include <iomanip>
-#include <iostream>
-#include <cstdio>
+#include<iomanip>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int units;
     float bill;
-    cout << "Enter required value(s): ";
-    cin >> units;
-    if(units<0)
+    cout<<"Enter required value(s): ";
+    cin>>units;
+    if(units < 0)
     {
         return 1;
     }
-    if(units<=100)
+    if(units <= 100)
     {
-        bill=units*1.5f;
+        bill = units*1.5f;
     }
-    else if(units<=200)
+    else if(units <= 200)
     {
-        bill=150+(units-100)*2.5f;
+        bill = 150+(units-100)*2.5f;
     }
     else
     {
-        bill=400+(units-200)*4;
+        bill = 400+(units-200)*4;
     }
-    cout << "Bill=" << fixed << setprecision(2) << bill << "\n";
+    cout<<"Bill = "<<fixed<<setprecision(2)<<bill<<"\n";
     return 0;
 }

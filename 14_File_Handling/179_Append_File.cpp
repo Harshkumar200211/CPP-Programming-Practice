@@ -1,15 +1,21 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
+#include<fstream>
 using namespace std;
+
 int main()
 {
-    FILE*fp=fopen("sample.txt","a");
-    if(!fp)
+    ofstream file("sample.txt", ios::app);
+
+    if(!file)
     {
+        cout<<"Unable to open file";
         return 1;
     }
-    fprintf(fp,"Appended line.\n");
-    fclose(fp);
-    puts("Data appended");
+
+    file<<"Appended line."<<endl;
+    file.close();
+
+    cout<<"Data appended";
+
     return 0;
 }

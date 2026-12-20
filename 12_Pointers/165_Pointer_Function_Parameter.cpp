@@ -1,14 +1,14 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 void update(int*p)
 {
     *p+=10;
 }
 int main()
 {
-    int value=15;
+    int value = 15;
     update(&value);
-    cout << "Updated=" << value << "\n";
+    cout<<"Updated = "<<value<<"\n";
     return 0;
 }

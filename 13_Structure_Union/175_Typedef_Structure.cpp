@@ -1,6 +1,6 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 typedef struct
 {
     int id;
@@ -8,7 +8,7 @@ typedef struct
 }Student;
 int main()
 {
-    Student s={12,'A'};
-    cout << "ID=" << s.id << " Grade=" << s.grade << "\n";
+    Student s = {12,'A'};
+    cout<<"ID = "<<s.id<<" Grade = "<<s.grade<<"\n";
     return 0;
 }

@@ -229,10 +229,10 @@ Total: 220 standalone C++17 programs across 17 topic folders.
 
 ## 15_Dynamic_Memory
 
-- `15_Dynamic_Memory/184_Malloc_Example.cpp` — Malloc Example
-- `15_Dynamic_Memory/185_Calloc_Example.cpp` — Calloc Example
-- `15_Dynamic_Memory/186_Realloc_Example.cpp` — Realloc Example
-- `15_Dynamic_Memory/187_Free_Example.cpp` — Free Example
+- `15_Dynamic_Memory/184_New_Operator.cpp` — New Operator
+- `15_Dynamic_Memory/185_Zero_Initialized_Array.cpp` — Zero Initialized Array
+- `15_Dynamic_Memory/186_Dynamic_Array_Resize.cpp` — Dynamic Array Resize
+- `15_Dynamic_Memory/187_Delete_Operator.cpp` — Delete Operator
 - `15_Dynamic_Memory/188_Dynamic_Array.cpp` — Dynamic Array
 - `15_Dynamic_Memory/189_Dynamic_Matrix.cpp` — Dynamic Matrix
 - `15_Dynamic_Memory/190_Dynamic_Student_Records.cpp` — Dynamic Student Records

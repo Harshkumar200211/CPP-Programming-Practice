@@ -1,10 +1,11 @@
 #include<iostream>
 using namespace std;
+
 unsigned long long factorial(int n)
 {
     int i;
-    unsigned long long f=1;
-    for(i=2;i<=n;i++)
+    unsigned long long f = 1;
+    for(i = 2; i <= n; i++)
     {
         f*=i;
     }
@@ -13,12 +14,12 @@ unsigned long long factorial(int n)
 int main()
 {
     int n;
-    cout << "Enter function input values: ";
-    cin >> n;
-    if(n<0 || n>20)
+    cout<<"Enter function input values: ";
+    cin>>n;
+    if(n < 0 || n > 20)
     {
         return 1;
     }
-    std::cout<<factorial(n)<<std::endl;
+    cout<<factorial(n)<<endl;
     return 0;
 }

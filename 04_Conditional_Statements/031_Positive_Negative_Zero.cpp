@@ -1,22 +1,22 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int n;
-    cout << "Enter number: ";
-    cin >> n;
-    if(n>0)
+    cout<<"Enter number: ";
+    cin>>n;
+    if(n > 0)
     {
-        cout << "Positive\n";
+        cout<<"Positive\n";
     }
-    else if(n<0)
+    else if(n < 0)
     {
-        cout << "Negative\n";
+        cout<<"Negative\n";
     }
     else
     {
-        cout << "Zero\n";
+        cout<<"Zero\n";
     }
     return 0;
 }

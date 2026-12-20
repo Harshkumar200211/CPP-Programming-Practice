@@ -1,9 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int fib(int n)
 {
-    if(n<=1)
+    if(n <= 1)
     {
         return n;
     }
@@ -13,16 +13,16 @@ int main()
 {
     int i;
     int n;
-    cout << "Enter input values: ";
-    cin >> n;
-    if(n<0 || n>40)
+    cout<<"Enter input values: ";
+    cin>>n;
+    if(n < 0 || n > 40)
     {
         return 1;
     }
-    for(i=0;i<n;i++)
+    for(i = 0; i < n; i++)
     {
-        cout << fib(i) << " ";
+        cout<<fib(i)<< " ";
     }
-    cout << "\n";
+    cout<<"\n";
     return 0;
 }

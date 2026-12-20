@@ -1,14 +1,14 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
-    char text[]="C Programming";
-    char*p=text;
+    char text[] = "C Programming";
+    char*p = text;
     while(*p)
     {
-        putchar(*p++);
+        cout<<*p++;
     }
-    putchar('\n');
+    cout<<'\n';
     return 0;
 }

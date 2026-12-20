@@ -1,37 +1,53 @@
-#include <iostream>
-#include <cctype>
-#include <cstdio>
+#include<iostream>
+#include<fstream>
+#include<cctype>
 using namespace std;
+
 int main()
 {
-    FILE*fp=fopen("sample.txt","r");
-    if(!fp)
+    ifstream file("sample.txt");
+
+    if(!file)
     {
+        cout<<"Unable to open file";
         return 1;
     }
-    int ch,words=0,lines=0,in=0,has=0;
-    while((ch=fgetc(fp))!=EOF)
+
+    int words = 0;
+    int lines = 0;
+    int inWord = 0;
+    int hasData = 0;
+    char ch;
+
+    while(file.get(ch))
     {
-        has=1;
-        if(ch=='\n')
+        hasData = 1;
+
+        if(ch == '\n')
         {
             lines++;
         }
-        if(isspace((unsigned char)ch))
+
+        if(isspace(static_cast < unsigned char > (ch)))
         {
-            in=0;
+            inWord = 0;
         }
-        else if(!in)
+        else if(!inWord)
         {
             words++;
-            in=1;
+            inWord = 1;
         }
     }
-    if(has && ch!='\n')
+
+    if(hasData && ch != '\n')
     {
         lines++;
     }
-    fclose(fp);
-    cout << "Words=" << words << " Lines=" << lines << "\n";
+
+    file.close();
+
+    cout<<"Words: "<<words<<endl;
+    cout<<"Lines: "<<lines;
+
     return 0;
 }

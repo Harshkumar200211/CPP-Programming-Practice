@@ -1,61 +1,89 @@
-#include <iostream>
-#include <cstdio>
-#include <cstdlib>
+#include<iostream>
 using namespace std;
+
 struct Node
 {
     int data;
-    struct Node*next;
+    Node* next;
 };
+
 int main()
 {
     int i;
-    struct Node*head=NULL;
-    int n,x,pos;
-    cout << "Enter input values: ";
-    cin >> n;
-    for(i=0;i<n;i++)
+    int n, x, position;
+    Node* head = nullptr;
+    Node* tail = nullptr;
+
+    cout<<"Enter number of nodes: ";
+    cin>>n;
+
+    if(n < 0 || n > 100)
     {
-        cin >> x;
-        struct Node*p=static_cast<Node*>(malloc(sizeof(*p)));
-        if(!p)
+        cout<<"Invalid number of nodes";
+        return 1;
+    }
+
+    cout<<"Enter node values: ";
+
+    for(i = 0; i < n; i++)
+    {
+        cin>>x;
+
+        Node* p = new Node;
+        p->data = x;
+        p->next = nullptr;
+
+        if(head == nullptr)
         {
-            return 1;
+            head = p;
         }
-        p->data=x;
-        p->next=head;
-        head=p;
-    }
-    cin >> pos;
-    if(pos==0 && head)
-    {
-        struct Node*t=head;
-        head=head->next;
-        free(t);
-    }
-    else
-    {
-        struct Node*q=head;
-        for(i=0;i<pos-1 && q;i++)
+        else
         {
-            q=q->next;
+            tail->next = p;
         }
-        if(q && q->next)
+
+        tail = p;
+    }
+
+    cout<<"Enter position to delete: ";
+    cin>>position;
+
+    if(position == 0 && head != nullptr)
+    {
+        Node* temp = head;
+        head = head->next;
+        delete temp;
+    }
+    else if(position > 0 && head != nullptr)
+    {
+        Node* current = head;
+
+        for(i = 0; i < position - 1 && current->next != nullptr; i++)
         {
-            struct Node*t=q->next;
-            q->next=t->next;
-            free(t);
+            current = current->next;
+        }
+
+        if(current->next != nullptr)
+        {
+            Node* temp = current->next;
+            current->next = temp->next;
+            delete temp;
         }
     }
-    for(struct Node*q=head;q;q=q->next)
+
+    cout<<"Updated linked list: ";
+
+    for(Node* current = head; current != nullptr; current = current->next)
     {
-        cout << q->data << " ";
+        cout<<current->data<< " ";
     }
-    while(head)
+
+    while(head != nullptr)
     {
-        struct Node*t=head;
-        head=head->next;
-        free(t);
+        Node* temp = head;
+        head = head->next;
+        delete temp;
     }
+
     return 0;
 }

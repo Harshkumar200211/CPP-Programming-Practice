@@ -1,7 +1,7 @@
-#include <iomanip>
-#include <iostream>
-#include <cstdio>
+#include<iomanip>
+#include<iostream>
 using namespace std;
+
 struct Employee
 {
     int id;
@@ -10,7 +10,7 @@ struct Employee
 };
 int main()
 {
-    struct Employee e={501,"Amit",35000};
-    cout << e.id << e.name << fixed << setprecision(2) << e.salary << "\n";
+    struct Employee e = {501,"Amit",35000};
+    cout<<e.id<<e.name<<fixed<<setprecision(2)<<e.salary<<"\n";
     return 0;
 }

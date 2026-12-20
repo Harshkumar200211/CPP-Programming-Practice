@@ -1,5 +1,31 @@
-#include <iostream>
-#include <string>
+#include<iostream>
+#include<string>
 using namespace std;
-class Student { string name; int roll; public: Student(string n, int r) : name(n), roll(r) {} void display() const { cout << name << " " << roll << endl; } };
-int main() { Student s("Aman", 12); s.display(); return 0; }
+
+class Student
+{
+private:
+    string name;
+    int roll;
+
+public:
+    Student(string n, int r)
+    {
+        name = n;
+        roll = r;
+    }
+
+    void display()
+    {
+        cout<<"Name: "<<name<<endl;
+        cout<<"Roll: "<<roll;
+    }
+};
+
+int main()
+{
+    Student s1("Aman", 12);
+    s1.display();
+
+    return 0;
+}

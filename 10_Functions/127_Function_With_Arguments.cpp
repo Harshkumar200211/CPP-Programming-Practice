@@ -1,9 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 void displaySum(int a,int b)
 {
-    cout << "Sum=" << a+b << "\n";
+    cout<<"Sum = "<<a+b<<"\n";
 }
 int main()
 {

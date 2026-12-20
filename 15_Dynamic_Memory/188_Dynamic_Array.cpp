@@ -1,32 +1,34 @@
-#include <iostream>
-#include <cstdio>
-#include <cstdlib>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i;
     int n;
-    cout << "Enter required values: ";
-    cin >> n;
-    if(n<1 || n>100)
+
+    cout<<"Enter number of elements: ";
+    cin>>n;
+
+    if(n < 1 || n > 100)
     {
+        cout<<"Invalid size";
         return 1;
     }
-    int*a=static_cast<int*>(malloc(n*sizeof(int)));
-    if(!a)
+
+    int* a = new int[n];
+    long sum = 0;
+
+    cout<<"Enter array elements: ";
+
+    for(i = 0; i < n; i++)
     {
-        return 1;
+        cin>>a[i];
+        sum = sum + a[i];
     }
-    for(i=0;i<n;i++)
-    {
-        cin >> a[i];
-    }
-    long sum=0;
-    for(i=0;i<n;i++)
-    {
-        sum+=a[i];
-    }
-    cout << "Sum=" << sum << "\n";
-    free(a);
+
+    cout<<"Sum: "<<sum;
+
+    delete[] a;
+
     return 0;
 }

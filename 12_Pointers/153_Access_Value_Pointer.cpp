@@ -1,12 +1,12 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
-    int n=75;
-    int*p=&n;
-    cout << "Before=" << *p << "\n";
-    *p=90;
-    cout << "After=" << n << "\n";
+    int n = 75;
+    int*p = &n;
+    cout<<"Before = "<<*p<<"\n";
+    *p = 90;
+    cout<<"After = "<<n<<"\n";
     return 0;
 }

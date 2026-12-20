@@ -1,42 +1,63 @@
-#include <iostream>
-#include <cstdio>
-#include <cstdlib>
+#include<iostream>
 using namespace std;
+
 struct Node
 {
     int data;
-    struct Node*next;
+    Node* next;
 };
+
 int main()
 {
     int i;
-    struct Node*head=NULL,**tail=&head;
-    int n,x;
-    cout << "Enter input values: ";
-    cin >> n;
-    for(i=0;i<n;i++)
+    int n, x;
+    Node* head = nullptr;
+    Node* tail = nullptr;
+
+    cout<<"Enter number of nodes: ";
+    cin>>n;
+
+    if(n < 0 || n > 100)
     {
-        cin >> x;
-        struct Node*p=static_cast<Node*>(malloc(sizeof(*p)));
-        if(!p)
+        cout<<"Invalid number of nodes";
+        return 1;
+    }
+
+    cout<<"Enter node values: ";
+
+    for(i = 0; i < n; i++)
+    {
+        cin>>x;
+
+        Node* p = new Node;
+        p->data = x;
+        p->next = nullptr;
+
+        if(head == nullptr)
         {
-            return 1;
+            head = p;
         }
-        p->data=x;
-        p->next=NULL;
-        *tail=p;
-        tail=&p->next;
+        else
+        {
+            tail->next = p;
+        }
+
+        tail = p;
     }
-    for(struct Node*p=head;p;p=p->next)
+
+    cout<<"Linked list elements: ";
+
+    for(Node* current = head; current != nullptr; current = current->next)
     {
-        cout << p->data << " ";
+        cout<<current->data<< " ";
     }
-    cout << "\n";
-    while(head)
+
+    while(head != nullptr)
     {
-        struct Node*t=head;
-        head=head->next;
-        free(t);
+        Node* temp = head;
+        head = head->next;
+        delete temp;
     }
+
     return 0;
 }

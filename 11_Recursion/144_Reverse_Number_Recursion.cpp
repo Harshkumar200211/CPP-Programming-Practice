@@ -1,9 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int reverse(int n,int r)
 {
-    if(n==0)
+    if(n == 0)
     {
         return r;
     }
@@ -12,8 +12,8 @@ int reverse(int n,int r)
 int main()
 {
     int n;
-    cout << "Enter input values: ";
-    cin >> n;
-    cout << "Reverse=" << reverse(n<0?-n:n,0)*(n<0?-1:1) << "\n";
+    cout<<"Enter input values: ";
+    cin>>n;
+    cout<<"Reverse = "<<reverse(n<0?-n:n,0)*(n<0?-1:1)<<"\n";
     return 0;
 }

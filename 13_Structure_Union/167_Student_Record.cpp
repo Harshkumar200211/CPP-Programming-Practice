@@ -1,7 +1,7 @@
-#include <iomanip>
-#include <iostream>
-#include <cstdio>
+#include<iomanip>
+#include<iostream>
 using namespace std;
+
 struct Student
 {
     int roll;
@@ -11,8 +11,8 @@ struct Student
 int main()
 {
     struct Student s;
-    cout << "Enter roll number, name and marks: ";
-    cin >> s.roll >> s.name >> s.marks;
-    cout << "Roll=" << s.roll << " Name=" << s.name << " Marks=" << fixed << setprecision(2) << s.marks << "\n";
+    cout<<"Enter roll number, name and marks: ";
+    cin>>s.roll>>s.name>>s.marks;
+    cout<<"Roll = "<<s.roll<<" Name = "<<s.name<<" Marks = "<<fixed<<setprecision(2)<<s.marks<<"\n";
     return 0;
 }

@@ -1,9 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int sum(int n)
 {
-    if(n<=0)
+    if(n <= 0)
     {
         return 0;
     }
@@ -12,12 +12,12 @@ int sum(int n)
 int main()
 {
     int n;
-    cout << "Enter input values: ";
-    cin >> n;
-    if(n<0)
+    cout<<"Enter input values: ";
+    cin>>n;
+    if(n < 0)
     {
         return 1;
     }
-    cout << "Sum=" << sum(n) << "\n";
+    cout<<"Sum = "<<sum(n)<<"\n";
     return 0;
 }

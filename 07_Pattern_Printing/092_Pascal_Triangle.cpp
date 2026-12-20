@@ -1,22 +1,22 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i,s,j;
-    for(i=0;i<5;i++)
+    for(i = 0; i < 5; i++)
     {
-        int v=1;
-        for(s=0;s<5-i;s++)
+        int v = 1;
+        for(s = 0; s < 5-i; s++)
         {
-            cout << " ";
+            cout<< " ";
         }
-        for(j=0;j<=i;j++)
+        for(j = 0; j <= i; j++)
         {
-            cout << v << " ";
-            v=v*(i-j)/(j+1);
+            cout<<v<< " ";
+            v = v*(i-j)/(j+1);
         }
-        cout << "\n";
+        cout<<"\n";
     }
     return 0;
 }

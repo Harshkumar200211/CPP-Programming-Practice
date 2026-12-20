@@ -1,11 +1,11 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     char name[100];
-    cout << "Enter name: ";
-    fgets(name,sizeof(name),stdin);
-    cout << "You entered:" << name;
+    cout<<"Enter name: ";
+    cin.getline(name, sizeof(name));
+    cout<<"You entered:"<<name;
     return 0;
 }

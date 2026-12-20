@@ -1,28 +1,43 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
+#include<cstring>
 using namespace std;
-int palindrome(char s[],int l,int r)
+
+int palindrome(char s[], int start, int end)
 {
-    if(l>=r)
+    if(start >= end)
     {
         return 1;
     }
-    if(s[l]!=s[r])
+
+    if(s[start] != s[end])
     {
         return 0;
     }
-    return palindrome(s,l+1,r-1);
+
+    return palindrome(s, start + 1, end - 1);
 }
+
 int main()
 {
     char s[100];
-    int n=0;
-    cout << "Enter input values: ";
-    fgets(s,sizeof(s),stdin);
-    while(s[n] && s[n]!='\n')
+    int n = 0;
+
+    cout<<"Enter a word: ";
+    cin.getline(s, 100);
+
+    while(s[n] != '\0')
     {
         n++;
     }
-    puts(palindrome(s,0,n-1)?"Palindrome":"Not palindrome");
+
+    if(palindrome(s, 0, n - 1))
+    {
+        cout<<"Palindrome";
+    }
+    else
+    {
+        cout<<"Not palindrome";
+    }
+
     return 0;
 }

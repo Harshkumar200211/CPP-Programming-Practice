@@ -1,23 +1,23 @@
-#include <iostream>
-#include <cctype>
-#include <cstdio>
-#include <cstring>
+#include<iostream>
+#include<cctype>
+#include<cstring>
 using namespace std;
+
 int main()
 {
     char s[100];
-    cout << "Enter string input: ";
-    fgets(s,sizeof(s),stdin);
-    int l=0,r=(int)strcspn(s,"\n")-1,ok=1;
+    cout<<"Enter string input: ";
+    cin.getline(s, sizeof(s));
+    int l = 0,r = (int)strcspn(s,"\n")-1,ok = 1;
     while(l<r)
     {
         if(tolower((unsigned char)s[l])!=tolower((unsigned char)s[r]))
         {
-            ok=0;
+            ok = 0;
         }
         l++;
         r--;
     }
-    puts(ok?"Palindrome":"Not palindrome");
+    cout<<(ok ? "Palindrome" : "Not palindrome")<<endl;
     return 0;
 }

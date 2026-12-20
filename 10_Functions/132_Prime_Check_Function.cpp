@@ -1,16 +1,16 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int isPrime(int n)
 {
     int i;
-    if(n<2)
+    if(n < 2)
     {
         return 0;
     }
-    for(i=2;i*i<=n;i++)
+    for(i = 2; i*i <= n; i++)
     {
-        if(n%i==0)
+        if(n%i == 0)
         {
             return 0;
         }
@@ -20,8 +20,8 @@ int isPrime(int n)
 int main()
 {
     int n;
-    cout << "Enter a number: ";
-    cin >> n;
-    puts(isPrime(n)?"Prime":"Not prime");
+    cout<<"Enter a number: ";
+    cin>>n;
+    cout<<(isPrime(n) ? "Prime" : "Not prime")<<endl;
     return 0;
 }

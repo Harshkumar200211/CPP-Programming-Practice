@@ -1,19 +1,30 @@
-#include <iomanip>
-#include <iostream>
-#include <cstdio>
+#include<iostream>
+#include<iomanip>
 using namespace std;
+
 struct Date
 {
-    int day,month,year;
+    int day, month, year;
 };
+
 struct Student
 {
     int roll;
-    struct Date dob;
+    Date dob;
 };
+
 int main()
 {
-    struct Student s={10,{15,8,2002}};
-    cout << s.roll << setfill('0') << setw(2) << s.dob.day << setfill(' ') << "-" << setfill('0') << setw(2) << s.dob.month << setfill(' ') << "-" << setfill('0') << setw(4) << s.dob.year << setfill(' ') << "\n";
+    Student s1 = {10, {15, 8, 2002}};
+
+    cout<<"Roll Number: "<<s1.roll<<endl;
+    cout<<"Date of Birth: ";
+    cout<<setfill('0')<<setw(2)<<s1.dob.day;
+    cout<<"-";
+    cout<<setfill('0')<<setw(2)<<s1.dob.month;
+    cout<<"-";
+    cout<<setfill('0')<<setw(4)<<s1.dob.year;
+    cout<<setfill(' ')<<endl;
+
     return 0;
 }

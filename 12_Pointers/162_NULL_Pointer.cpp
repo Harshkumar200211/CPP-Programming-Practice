@@ -1,12 +1,12 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
-    int*p=NULL;
-    if(p==NULL)
+    int*p = NULL;
+    if(p == NULL)
     {
-        puts("Pointer is NULL");
+        cout<<"Pointer is NULL"<<endl;
     }
     return 0;
 }

@@ -1,10 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
 
 int main()
 {
-    int number=100;
-    cout << number << "\n";
+    int number = 100;
+    cout<<number<<"\n";
     return 0;
 }

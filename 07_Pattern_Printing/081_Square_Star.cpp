@@ -1,16 +1,16 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i,j;
-    for(i=1;i<=5;i++)
+    for(i = 1; i <= 5; i++)
     {
-        for(j=1;j<=5;j++)
+        for(j = 1; j <= 5; j++)
         {
-            cout << "*";
+            cout<<"*";
         }
-        cout << "\n";
+        cout<<"\n";
     }
     return 0;
 }

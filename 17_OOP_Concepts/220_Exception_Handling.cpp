@@ -1,5 +1,26 @@
-#include <iostream>
-#include <stdexcept>
+#include<iostream>
 using namespace std;
-double divide(double a, double b) { if (b == 0) throw invalid_argument("Division by zero"); return a / b; }
-int main() { try { cout << divide(10, 2) << endl; cout << divide(5, 0) << endl; } catch (const exception& error) { cout << "Error: " << error.what() << endl; } return 0; }
+
+int main()
+{
+    int a, b;
+
+    cout<<"Enter two numbers: ";
+    cin>>a>>b;
+
+    try
+    {
+        if(b == 0)
+        {
+            throw b;
+        }
+
+        cout<<"Division: "<<a / b;
+    }
+    catch(int x)
+    {
+        cout<<"Division by zero is not allowed";
+    }
+
+    return 0;
+}

@@ -1,36 +1,45 @@
-#include <iomanip>
-#include <iostream>
-#include <cstdio>
-#include <cstdlib>
+#include<iostream>
+#include<iomanip>
 using namespace std;
+
 struct Student
 {
     int roll;
     float marks;
 };
+
 int main()
 {
     int i;
     int n;
-    cout << "Enter required values: ";
-    cin >> n;
-    if(n<1 || n>100)
+
+    cout<<"Enter number of students: ";
+    cin>>n;
+
+    if(n < 1 || n > 100)
     {
+        cout<<"Invalid number of students";
         return 1;
     }
-    struct Student*s=static_cast<Student*>(malloc(n*sizeof(*s)));
-    if(!s)
+
+    Student* s = new Student[n];
+
+    cout<<"Enter roll number and marks:"<<endl;
+
+    for(i = 0; i < n; i++)
     {
-        return 1;
+        cin>>s[i].roll>>s[i].marks;
     }
-    for(i=0;i<n;i++)
+
+    cout<<"Student records:"<<endl;
+
+    for(i = 0; i < n; i++)
     {
-        cin >> s[i].roll >> s[i].marks;
+        cout<<"Roll: "<<s[i].roll;
+        cout<<" Marks: "<<fixed<<setprecision(2)<<s[i].marks<<endl;
     }
-    for(i=0;i<n;i++)
-    {
-        cout << s[i].roll << fixed << setprecision(2) << s[i].marks << "\n";
-    }
-    free(s);
+
+    delete[] s;
+
     return 0;
 }

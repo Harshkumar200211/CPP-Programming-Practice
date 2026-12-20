@@ -1,54 +1,54 @@
-#include <iostream>
-#include <cstdio>
-#include <cstdlib>
+#include<iostream>
 using namespace std;
+
 int main()
 {
-    int i,j;
-    int r,c;
-    cout << "Enter required values: ";
-    cin >> r >> c;
-    if(r<1 || c<1 || r>20 || c>20)
+    int i, j;
+    int rows, columns;
+
+    cout<<"Enter rows and columns: ";
+    cin>>rows>>columns;
+
+    if(rows < 1 || columns < 1 || rows > 20 || columns > 20)
     {
+        cout<<"Invalid matrix size";
         return 1;
     }
-    int**a=static_cast<int**>(malloc(r*sizeof(int*)));
-    if(!a)
+
+    int** a = new int*[rows];
+
+    for(i = 0; i < rows; i++)
     {
-        return 1;
+        a[i] = new int[columns];
     }
-    for(i=0;i<r;i++)
+
+    cout<<"Enter matrix elements: ";
+
+    for(i = 0; i < rows; i++)
     {
-        a[i]=static_cast<int*>(malloc(c*sizeof(int)));
-        if(!a[i])
+        for(j = 0; j < columns; j++)
         {
-            while(i--)
-            {
-                free(a[i]);
-            }
-            free(a);
-            return 1;
+            cin>>a[i][j];
         }
     }
-    for(i=0;i<r;i++)
+
+    cout<<"Matrix:"<<endl;
+
+    for(i = 0; i < rows; i++)
     {
-        for(j=0;j<c;j++)
+        for(j = 0; j < columns; j++)
         {
-            cin >> a[i][j];
+            cout<<a[i][j]<< " ";
         }
+        cout<<endl;
     }
-    for(i=0;i<r;i++)
+
+    for(i = 0; i < rows; i++)
     {
-        for(j=0;j<c;j++)
-        {
-            cout << a[i][j] << " ";
-        }
-        cout << "\n";
+        delete[] a[i];
     }
-    for(i=0;i<r;i++)
-    {
-        free(a[i]);
-    }
-    free(a);
+
+    delete[] a;
+
     return 0;
 }

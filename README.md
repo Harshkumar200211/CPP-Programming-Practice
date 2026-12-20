@@ -65,3 +65,18 @@ Executables are stored under `Build/<TopicFolder>/`. Each source file is an inde
 ## Learning note
 
 The first 200 programs teach core programming constructs in C++ syntax using stream-based console input/output. The final 20 programs are dedicated OOP examples and demonstrate class-based design directly.
+
+## Classroom code style
+
+All examples follow the teaching style used in the `@cppbyharshsir` lecture posts:
+
+- Use `#include<iostream>` for standard console input/output.
+- Use `using namespace std;` in every program.
+- Keep `main()`, classes and functions on separate lines with opening and closing braces on their own lines.
+- Use four spaces for each indentation level.
+- Keep spaces around assignment and comparison operators, for example `i = 1` and `i <= 10`.
+- Write stream statements in the classroom style: `cout<<i<< " ";` and `cin>>number;`.
+- Keep one statement per line and leave blank lines between logical sections.
+- Use `fstream` for file-handling examples; do not use C `stdio` functions.
+
+The examples are intended for BCA 1st Year learners and should be readable on a classroom projector.

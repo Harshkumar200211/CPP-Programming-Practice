@@ -1,20 +1,20 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i,s,j;
-    for(i=5;i>=1;i--)
+    for(i = 5; i >= 1; i--)
     {
-        for(s=1;s<=5-i;s++)
+        for(s = 1; s <= 5-i; s++)
         {
-            cout << " ";
+            cout<< " ";
         }
-        for(j=1;j<=2*i-1;j++)
+        for(j = 1; j <= 2*i-1; j++)
         {
-            cout << "*";
+            cout<<"*";
         }
-        cout << "\n";
+        cout<<"\n";
     }
     return 0;
 }

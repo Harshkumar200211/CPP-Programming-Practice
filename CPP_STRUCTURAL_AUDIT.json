@@ -3,10 +3,14 @@
     "topic_folder_count":  17,
     "numbering_complete":  true,
     "missing_main_count":  0,
-    "missing_main":  [
-
-                     ],
-    "printf_scanf_calls_remaining":  0,
+    "missing_namespace_count":  0,
+    "c_stdio_calls_remaining":  0,
+    "c_memory_calls_remaining":  0,
+    "c_headers_remaining":  0,
+    "stream_style_issues":  0,
+    "long_lines_over_120":  0,
     "oop_program_count":  20,
-    "build_executable_count":  220
+    "build_executable_count":  220,
+    "runtime_tests_passed":  51,
+    "runtime_tests_total":  51
 }

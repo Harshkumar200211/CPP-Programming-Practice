@@ -1,13 +1,13 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i;
-    const char*names[]={"C","Python","C++"};
-    for(i=0;i<3;i++)
+    const char*names[] = {"C","Python","C++"};
+    for(i = 0; i < 3; i++)
     {
-        puts(names[i]);
+        cout<<names[i]<<endl;
     }
     return 0;
 }

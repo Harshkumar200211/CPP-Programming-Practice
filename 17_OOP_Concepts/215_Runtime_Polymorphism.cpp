@@ -1,4 +1,31 @@
-#include <iostream>
+#include<iostream>
 using namespace std;
-class Animal { public: virtual void sound() const { cout << "Animal sound" << endl; } virtual ~Animal() {} }; class Dog : public Animal { public: void sound() const override { cout << "Bark" << endl; } };
-int main() { Dog dog; Animal& animal = dog; animal.sound(); return 0; }
+
+class Animal
+{
+public:
+    virtual void sound()
+    {
+        cout<<"Animal makes a sound"<<endl;
+    }
+};
+
+class Dog : public Animal
+{
+public:
+    void sound()
+    {
+        cout<<"Dog barks";
+    }
+};
+
+int main()
+{
+    Animal* a;
+    Dog d1;
+
+    a = &d1;
+    a->sound();
+
+    return 0;
+}

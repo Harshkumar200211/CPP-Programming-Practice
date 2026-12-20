@@ -1,14 +1,14 @@
-#include <iomanip>
-#include <iostream>
-#include <cstdio>
+#include<iomanip>
+#include<iostream>
 using namespace std;
+
 double power(double x,int n)
 {
-    if(n==0)
+    if(n == 0)
     {
         return 1;
     }
-    if(n<0)
+    if(n < 0)
     {
         return 1/power(x,-n);
     }
@@ -18,12 +18,12 @@ int main()
 {
     double x;
     int n;
-    cout << "Enter input values: ";
-    cin >> x >> n;
-    if(x==0 && n<0)
+    cout<<"Enter input values: ";
+    cin>>x>>n;
+    if(x == 0 && n < 0)
     {
         return 1;
     }
-    cout << fixed << setprecision(6) << power(x,n) << "\n";
+    cout<<fixed<<setprecision(6)<<power(x,n)<<"\n";
     return 0;
 }

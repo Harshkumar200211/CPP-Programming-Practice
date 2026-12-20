@@ -1,10 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
 
 int main()
 {
-    char grade='A';
-    cout << grade << "\n";
+    char grade = 'A';
+    cout<<grade<<"\n";
     return 0;
 }

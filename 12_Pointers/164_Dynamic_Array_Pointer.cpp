@@ -1,31 +1,37 @@
-#include <iostream>
-#include <cstdio>
-#include <cstdlib>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i;
     int n;
-    cout << "Enter input values: ";
-    cin >> n;
-    if(n<1 || n>100)
+
+    cout<<"Enter number of elements: ";
+    cin>>n;
+
+    if(n < 1 || n > 100)
     {
+        cout<<"Invalid size";
         return 1;
     }
-    int*a=static_cast<int*>(malloc(n*sizeof(int)));
-    if(!a)
+
+    int* a = new int[n];
+
+    cout<<"Enter array elements: ";
+
+    for(i = 0; i < n; i++)
     {
-        return 1;
+        cin>>a[i];
     }
-    for(i=0;i<n;i++)
+
+    cout<<"Array elements: ";
+
+    for(i = 0; i < n; i++)
     {
-        cin >> a[i];
+        cout<<a[i]<< " ";
     }
-    for(i=0;i<n;i++)
-    {
-        cout << a[i] << " ";
-    }
-    cout << "\n";
-    free(a);
+
+    delete[] a;
+
     return 0;
 }

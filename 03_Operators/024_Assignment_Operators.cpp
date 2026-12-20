@@ -1,14 +1,14 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
-    int a=10;
+    int a = 10;
     a+=5;
-    cout << "+=" << a << "\n";
+    cout<<"+="<<a<<"\n";
     a-=3;
-    cout << "-=" << a << "\n";
+    cout<<"-="<<a<<"\n";
     a*=2;
-    cout << "*=" << a << "\n";
+    cout<<"*="<<a<<"\n";
     return 0;
 }

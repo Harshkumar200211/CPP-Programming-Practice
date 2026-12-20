@@ -1,22 +1,34 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
+#include<fstream>
+#include<string>
 using namespace std;
+
 struct Student
 {
     int roll;
-    char name[40];
+    string name;
     float marks;
 };
+
 int main()
 {
-    FILE*fp=fopen("students.txt","w");
-    if(!fp)
+    ofstream file("students.txt");
+
+    if(!file)
     {
+        cout<<"Unable to create file";
         return 1;
     }
-    struct Student s={101,"Aman",85.5f};
-    fprintf(fp,"%d%s%.2f\n",s.roll,s.name,s.marks);
-    fclose(fp);
-    puts("Student record saved");
+
+    Student s1;
+    s1.roll = 101;
+    s1.name = "Aman";
+    s1.marks = 85.5;
+
+    file<<s1.roll<< " "<<s1.name<< " "<<s1.marks<<endl;
+    file.close();
+
+    cout<<"Student record saved";
+
     return 0;
 }

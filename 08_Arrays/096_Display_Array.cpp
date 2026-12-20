@@ -1,14 +1,14 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int i;
-    int a[]={10,20,30,40,50};
-    for(i=0;i<5;i++)
+    int a[] = {10,20,30,40,50};
+    for(i = 0; i < 5; i++)
     {
-        cout << a[i] << " ";
+        cout<<a[i]<< " ";
     }
-    cout << "\n";
+    cout<<"\n";
     return 0;
 }

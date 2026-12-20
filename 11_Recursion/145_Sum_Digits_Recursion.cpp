@@ -1,9 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int digitSum(int n)
 {
-    if(n==0)
+    if(n == 0)
     {
         return 0;
     }
@@ -12,12 +12,12 @@ int digitSum(int n)
 int main()
 {
     int n;
-    cout << "Enter input values: ";
-    cin >> n;
-    if(n<0)
+    cout<<"Enter input values: ";
+    cin>>n;
+    if(n < 0)
     {
-        n=-n;
+        n = -n;
     }
-    cout << "Sum=" << digitSum(n) << "\n";
+    cout<<"Sum = "<<digitSum(n)<<"\n";
     return 0;
 }

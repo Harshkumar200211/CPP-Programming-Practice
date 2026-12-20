@@ -12,16 +12,16 @@
         "Output":  "Enter number: Even"
     },
     {
-        "Program":  "032_Even_Odd",
+        "Program":  "047_Print_10_To_1",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Enter number: Odd"
+        "Output":  "10 9 8 7 6 5 4 3 2 1"
     },
     {
         "Program":  "051_Multiplication_Table",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Enter a number or range: 5 x1=5\r\n5 x2=10\r\n5 x3=15\r\n5 x4=20\r\n5 x5=25\r\n5 x6=30\r\n5 x7=35\r\n5 x8=40\r\n5 x9=45\r\n5 x10=50"
+        "Output":  "Enter a number or range: 5 x1 = 5\r\n5 x2 = 10\r\n5 x3 = 15\r\n5 x4 = 20\r\n5 x5 = 25\r\n5 x6 = 30\r\n5 x7 = 35\r\n5 x8 = 40\r\n5 x9 = 45\r\n5 x10 = 50"
     },
     {
         "Program":  "096_Display_Array",
@@ -39,7 +39,7 @@
         "Program":  "129_Add_Using_Function",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Enter function input values: Sum=20"
+        "Output":  "Enter function input values: Sum = 20"
     },
     {
         "Program":  "141_Factorial_Recursion",
@@ -51,7 +51,7 @@
         "Program":  "167_Student_Record",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Enter roll number, name and marks: Roll=101 Name=Harsh Marks=88.50"
+        "Output":  "Enter roll number, name and marks: Roll = 101 Name = Harsh Marks = 88.50"
     },
     {
         "Program":  "198_Bubble_Sort",
@@ -81,13 +81,13 @@
         "Program":  "204_Parameterized_Constructor",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Aman 12"
+        "Output":  "Name: Aman\r\nRoll: 12"
     },
     {
         "Program":  "205_Copy_Constructor",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "25"
+        "Output":  "Value: 25"
     },
     {
         "Program":  "206_Destructor",
@@ -99,7 +99,7 @@
         "Program":  "207_Static_Data_Member",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Objects: 3"
+        "Output":  "Total objects: 3"
     },
     {
         "Program":  "208_Friend_Function",
@@ -123,7 +123,7 @@
         "Program":  "211_Hierarchical_Inheritance",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Shape\r\nShape"
+        "Output":  "This is a shape\r\nThis is a shape"
     },
     {
         "Program":  "212_Multiple_Inheritance",
@@ -135,48 +135,174 @@
         "Program":  "213_Function_Overloading",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "9\r\n5.6"
+        "Output":  "Sum of two numbers: 9\r\nSum of three numbers: 15"
     },
     {
         "Program":  "214_Operator_Overloading",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "20 meters"
+        "Output":  "Total distance: 20 meters"
     },
     {
         "Program":  "215_Runtime_Polymorphism",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Bark"
+        "Output":  "Dog barks"
     },
     {
         "Program":  "216_Abstract_Class",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Area: 20"
+        "Output":  "Enter length: Enter breadth: Area: 20"
     },
     {
         "Program":  "217_Method_Overriding",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Derived class"
+        "Output":  "This is Son class"
     },
     {
         "Program":  "218_Composition",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "Engine started\r\nCar ready"
+        "Output":  "Engine started\r\nCar is ready"
     },
     {
         "Program":  "219_Class_Template",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "20\r\n4.5"
+        "Output":  "Larger integer: 20\r\nLarger decimal: 4.5"
     },
     {
         "Program":  "220_Exception_Handling",
         "Passed":  true,
         "ExitCode":  0,
-        "Output":  "5\r\nError: Division by zero"
+        "Output":  "Enter two numbers: Division by zero is not allowed"
+    },
+    {
+        "Program":  "164_Dynamic_Array_Pointer",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter number of elements: Enter array elements: Array elements: 10 20 30"
+    },
+    {
+        "Program":  "184_New_Operator",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "10 20 30 40 50"
+    },
+    {
+        "Program":  "185_Zero_Initialized_Array",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Array elements: 0 0 0 0 0"
+    },
+    {
+        "Program":  "186_Dynamic_Array_Resize",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "1 2 3 4 5"
+    },
+    {
+        "Program":  "187_Delete_Operator",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Value: 50\r\nMemory released"
+    },
+    {
+        "Program":  "188_Dynamic_Array",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter number of elements: Enter array elements: Sum: 6"
+    },
+    {
+        "Program":  "189_Dynamic_Matrix",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter rows and columns: Enter matrix elements: Matrix:\r\n1 2 \r\n3 4"
+    },
+    {
+        "Program":  "190_Dynamic_Student_Records",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter number of students: Enter roll number and marks:\r\nStudent records:\r\nRoll: 101 Marks: 88.50\r\nRoll: 102 Marks: 90.00"
+    },
+    {
+        "Program":  "193_Circular_Queue",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "1.Enqueue 2.Dequeue 3.Display 0.Exit: Enter value: 1.Enqueue 2.Dequeue 3.Display 0.Exit: Enter value: 1.Enqueue 2.Dequeue 3.Display 0.Exit: 10 20 \r\n1.Enqueue 2.Dequeue 3.Display 0.Exit: Removed: 10\r\n1.Enqueue 2.Dequeue 3.Display 0.Exit: 20 \r\n1.Enqueue 2.Dequeue 3.Display 0.Exit:"
+    },
+    {
+        "Program":  "194_Singly_Linked_List",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter number of nodes: Enter node values: Linked list: 10 20 30"
+    },
+    {
+        "Program":  "195_Insert_Linked_List",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter number of nodes: Enter node values: Enter position and value to insert: Updated linked list: 10 99 20 30"
+    },
+    {
+        "Program":  "196_Delete_Linked_List_Node",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter number of nodes: Enter node values: Enter position to delete: Updated linked list: 10 30"
+    },
+    {
+        "Program":  "197_Traversal_Linked_List",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Enter number of nodes: Enter node values: Linked list elements: 10 20 30"
+    },
+    {
+        "Program":  "176_Create_File",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "File created"
+    },
+    {
+        "Program":  "177_Write_File",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Data written"
+    },
+    {
+        "Program":  "178_Read_File",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Learning C++ file handling."
+    },
+    {
+        "Program":  "179_Append_File",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Data appended"
+    },
+    {
+        "Program":  "180_Copy_File",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "File copied"
+    },
+    {
+        "Program":  "181_Count_Characters_File",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Characters: 43"
+    },
+    {
+        "Program":  "182_Count_Words_Lines",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Words: 6\r\nLines: 2"
+    },
+    {
+        "Program":  "183_Student_File_Records",
+        "Passed":  true,
+        "ExitCode":  0,
+        "Output":  "Student record saved"
     }
 ]

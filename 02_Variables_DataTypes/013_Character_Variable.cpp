@@ -1,10 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
 
 int main()
 {
-    char section='B';
-    cout << "Section=" << section << "\n";
+    char section = 'B';
+    cout<<"Section = "<<section<<"\n";
     return 0;
 }

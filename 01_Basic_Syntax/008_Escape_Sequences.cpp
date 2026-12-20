@@ -1,11 +1,10 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
 
 int main()
 {
-    cout << "Name\tAge\n";
-    cout << "Harsh\t24\n";
-    cout << "He said \"Hello\"\n";
+    cout<<"Name\tAge\n";
+    cout<<"Harsh\t24\n";
+    cout<<"He said \"Hello\"\n";
     return 0;
 }

@@ -1,14 +1,14 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 void change(int*x)
 {
-    *x=100;
+    *x = 100;
 }
 int main()
 {
-    int a=10;
+    int a = 10;
     change(&a);
-    cout << "Updated=" << a << "\n";
+    cout<<"Updated = "<<a<<"\n";
     return 0;
 }

@@ -1,22 +1,22 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     int a,b,c;
-    cout << "Enter required value(s): ";
-    cin >> a >> b >> c;
-    if(a>=b && a>=c)
+    cout<<"Enter required value(s): ";
+    cin>>a>>b>>c;
+    if(a >= b && a >= c)
     {
-        cout << "Largest=" << a << "\n";
+        cout<<"Largest = "<<a<<"\n";
     }
-    else if(b>=a && b>=c)
+    else if(b >= a && b >= c)
     {
-        cout << "Largest=" << b << "\n";
+        cout<<"Largest = "<<b<<"\n";
     }
     else
     {
-        cout << "Largest=" << c << "\n";
+        cout<<"Largest = "<<c<<"\n";
     }
     return 0;
 }

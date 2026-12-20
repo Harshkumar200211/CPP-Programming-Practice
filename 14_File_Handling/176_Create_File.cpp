@@ -1,15 +1,19 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
+#include<fstream>
 using namespace std;
+
 int main()
 {
-    FILE*fp=fopen("sample.txt","w");
-    if(!fp)
+    ofstream file("sample.txt");
+
+    if(!file)
     {
-        perror("sample.txt");
+        cout<<"Unable to create file";
         return 1;
     }
-    fclose(fp);
-    puts("File created");
+
+    file.close();
+    cout<<"File created";
+
     return 0;
 }

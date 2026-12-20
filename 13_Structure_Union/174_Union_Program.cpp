@@ -1,7 +1,7 @@
-#include <iomanip>
-#include <iostream>
-#include <cstdio>
+#include<iomanip>
+#include<iostream>
 using namespace std;
+
 union Number
 {
     int i;
@@ -10,9 +10,9 @@ union Number
 int main()
 {
     union Number n;
-    n.i=25;
-    cout << "Integer=" << n.i << "\n";
-    n.f=7.5f;
-    cout << "Float=" << fixed << setprecision(1) << n.f << "\n";
+    n.i = 25;
+    cout<<"Integer = "<<n.i<<"\n";
+    n.f = 7.5f;
+    cout<<"Float = "<<fixed<<setprecision(1)<<n.f<<"\n";
     return 0;
 }

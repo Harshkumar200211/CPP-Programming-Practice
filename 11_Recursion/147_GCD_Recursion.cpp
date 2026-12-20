@@ -1,9 +1,9 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int gcd(int a,int b)
 {
-    if(b==0)
+    if(b == 0)
     {
         return a;
     }
@@ -12,16 +12,16 @@ int gcd(int a,int b)
 int main()
 {
     int a,b;
-    cout << "Enter input values: ";
-    cin >> a >> b;
-    if(a<0)
+    cout<<"Enter input values: ";
+    cin>>a>>b;
+    if(a < 0)
     {
-        a=-a;
+        a = -a;
     }
-    if(b<0)
+    if(b < 0)
     {
-        b=-b;
+        b = -b;
     }
-    cout << "GCD=" << gcd(a,b) << "\n";
+    cout<<"GCD = "<<gcd(a,b)<<"\n";
     return 0;
 }

@@ -1,22 +1,22 @@
-#include <iostream>
-#include <cstdio>
+#include<iostream>
 using namespace std;
+
 int main()
 {
     char ch;
-    cout << "Enter required value(s): ";
-    cin >> ch;
-    if(ch>='A' && ch<='Z')
+    cout<<"Enter required value(s): ";
+    cin>>ch;
+    if(ch >= 'A' && ch <= 'Z')
     {
-        cout << "Uppercase\n";
+        cout<<"Uppercase\n";
     }
-    else if(ch>='a' && ch<='z')
+    else if(ch >= 'a' && ch <= 'z')
     {
-        cout << "Lowercase\n";
+        cout<<"Lowercase\n";
     }
     else
     {
-        cout << "Not an alphabet\n";
+        cout<<"Not an alphabet\n";
     }
     return 0;
 }
