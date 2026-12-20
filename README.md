@@ -1,6 +1,6 @@
 ﻿# C++ Programming Practice with OOP — 220 Programs
 
-A student-focused C++17 practice library containing 200 programming-fundamentals exercises and 20 dedicated Object-Oriented Programming examples.
+A student-focused C++17 practice library containing 200 programming-fundamentals exercises and 20 dedicated Object-Oriented Programming examples.\n\n[![Build](https://github.com/Harshkumar200211/CPP-Programming-Practice/actions/workflows/cpp-programming-checks.yml/badge.svg)](https://github.com/Harshkumar200211/CPP-Programming-Practice/actions/workflows/cpp-programming-checks.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Curriculum
 
