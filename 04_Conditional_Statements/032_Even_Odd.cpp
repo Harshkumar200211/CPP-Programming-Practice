@@ -1,16 +1,18 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n;
-    printf("Enter number: ");
-    scanf("%d",&n);
+    cout << "Enter number: ";
+    cin >> n;
     if(n%2==0)
     {
-        printf("Even\n");
+        cout << "Even\n";
     }
     else
     {
-        printf("Odd\n");
+        cout << "Odd\n";
     }
     return 0;
 }

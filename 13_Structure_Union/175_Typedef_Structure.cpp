@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 typedef struct
 {
     int id;
@@ -7,6 +9,6 @@ typedef struct
 int main()
 {
     Student s={12,'A'};
-    printf("ID=%d Grade=%c\n",s.id,s.grade);
+    cout << "ID=" << s.id << " Grade=" << s.grade << "\n";
     return 0;
 }

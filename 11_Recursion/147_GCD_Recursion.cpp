@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int gcd(int a,int b)
 {
     if(b==0)
@@ -10,8 +12,8 @@ int gcd(int a,int b)
 int main()
 {
     int a,b;
-    printf("Enter input values: ");
-    scanf("%d%d",&a,&b);
+    cout << "Enter input values: ";
+    cin >> a >> b;
     if(a<0)
     {
         a=-a;
@@ -20,6 +22,6 @@ int main()
     {
         b=-b;
     }
-    printf("GCD=%d\n",gcd(a,b));
+    cout << "GCD=" << gcd(a,b) << "\n";
     return 0;
 }

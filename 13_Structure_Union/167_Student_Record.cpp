@@ -1,4 +1,7 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 struct Student
 {
     int roll;
@@ -8,8 +11,8 @@ struct Student
 int main()
 {
     struct Student s;
-    printf("Enter roll number, name and marks: ");
-    scanf("%d%39s%f",&s.roll,s.name,&s.marks);
-    printf("Roll=%d Name=%s Marks=%.2f\n",s.roll,s.name,s.marks);
+    cout << "Enter roll number, name and marks: ";
+    cin >> s.roll >> s.name >> s.marks;
+    cout << "Roll=" << s.roll << " Name=" << s.name << " Marks=" << fixed << setprecision(2) << s.marks << "\n";
     return 0;
 }

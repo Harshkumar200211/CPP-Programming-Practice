@@ -1,4 +1,7 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 union Number
 {
     int i;
@@ -8,8 +11,8 @@ int main()
 {
     union Number n;
     n.i=25;
-    printf("Integer=%d\n",n.i);
+    cout << "Integer=" << n.i << "\n";
     n.f=7.5f;
-    printf("Float=%.1f\n",n.f);
+    cout << "Float=" << fixed << setprecision(1) << n.f << "\n";
     return 0;
 }

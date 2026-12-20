@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i,j;
@@ -7,9 +9,9 @@ int main()
     {
         for(j=1;j<=c;j++)
         {
-            printf("%s",i==1 || i==r || j==1 || j==c?"*":"  ");
+            cout << (i == 1 || i == r || j == 1 || j == c ? "*" : "  ");
         }
-        printf("\n");
+        cout << "\n";
     }
     return 0;
 }

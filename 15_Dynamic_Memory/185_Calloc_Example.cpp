@@ -1,5 +1,7 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
 int main()
 {
     int i;
@@ -10,9 +12,9 @@ int main()
     }
     for(i=0;i<5;i++)
     {
-        printf("%d ",p[i]);
+        cout << p[i] << " ";
     }
-    printf("\n");
+    cout << "\n";
     free(p);
     return 0;
 }

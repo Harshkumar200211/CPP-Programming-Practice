@@ -1,12 +1,14 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int a[5],min;
-    printf("Enter array elements: ");
+    cout << "Enter array elements: ";
     for(i=0;i<5;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     min=a[0];
     for(i=1;i<5;i++)
@@ -16,6 +18,6 @@ int main()
             min=a[i];
         }
     }
-    printf("Smallest=%d\n",min);
+    cout << "Smallest=" << min << "\n";
     return 0;
 }

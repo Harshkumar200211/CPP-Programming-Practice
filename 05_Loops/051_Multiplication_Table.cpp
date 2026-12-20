@@ -1,13 +1,15 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int n;
-    printf("Enter a number or range: ");
-    scanf("%d",&n);
+    cout << "Enter a number or range: ";
+    cin >> n;
     for(i=1;i<=10;i++)
     {
-        printf("%d x%d=%d\n",n,i,n*i);
+        cout << n << " x" << i << "=" << n*i << "\n";
     }
     return 0;
 }

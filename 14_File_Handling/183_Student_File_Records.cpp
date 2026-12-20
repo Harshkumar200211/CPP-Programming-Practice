@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 struct Student
 {
     int roll;

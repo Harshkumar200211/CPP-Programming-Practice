@@ -1,16 +1,18 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int a[3],b[3],c[6];
-    printf("Enter array elements: ");
+    cout << "Enter array elements: ";
     for(i=0;i<3;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     for(i=0;i<3;i++)
     {
-        scanf("%d",&b[i]);
+        cin >> b[i];
     }
     for(i=0;i<3;i++)
     {
@@ -19,8 +21,8 @@ int main()
     }
     for(i=0;i<6;i++)
     {
-        printf("%d ",c[i]);
+        cout << c[i] << " ";
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

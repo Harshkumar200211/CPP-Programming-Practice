@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     unsigned int n;
-    printf("Enter a number: ");
-    scanf("%u",&n);
-    printf("Hexadecimal=%X\n",n);
+    cout << "Enter a number: ";
+    cin >> n;
+    cout << "Hexadecimal=" << hex << uppercase << n << dec << nouppercase << "\n";
     return 0;
 }

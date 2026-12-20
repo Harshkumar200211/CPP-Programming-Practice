@@ -1,10 +1,12 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int square(int n)
 {
     return n*n;
 }
 int main()
 {
-    printf("Square=%d\n",square(6));
+    cout << "Square=" << square(6) << "\n";
     return 0;
 }

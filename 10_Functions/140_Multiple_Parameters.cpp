@@ -1,10 +1,12 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int calculate(int a,int b,int c)
 {
     return a+b+c;
 }
 int main()
 {
-    printf("Total=%d\n",calculate(10,20,30));
+    cout << "Total=" << calculate(10,20,30) << "\n";
     return 0;
 }

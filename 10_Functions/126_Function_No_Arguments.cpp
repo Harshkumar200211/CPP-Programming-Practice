@@ -1,7 +1,9 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 void greet()
 {
-    printf("Welcome to C programming\n");
+    cout << "Welcome to C programming\n";
 }
 int main()
 {

@@ -1,17 +1,19 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int d;
-    printf("Enter required value(s): ");
-    scanf("%d",&d);
+    cout << "Enter required value(s): ";
+    cin >> d;
     const char*days[]={"Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"};
     if(d>=1 && d<=7)
     {
-        printf("%s\n",days[d-1]);
+        cout << days[d-1] << "\n";
     }
     else
     {
-        printf("Invalid day\n");
+        cout << "Invalid day\n";
     }
     return 0;
 }

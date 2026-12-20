@@ -1,20 +1,22 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n;
-    printf("Enter number: ");
-    scanf("%d",&n);
+    cout << "Enter number: ";
+    cin >> n;
     if(n>0)
     {
-        printf("Positive\n");
+        cout << "Positive\n";
     }
     else if(n<0)
     {
-        printf("Negative\n");
+        cout << "Negative\n";
     }
     else
     {
-        printf("Zero\n");
+        cout << "Zero\n";
     }
     return 0;
 }

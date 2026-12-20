@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     char name[100];
-    printf("Enter name: ");
+    cout << "Enter name: ";
     fgets(name,sizeof(name),stdin);
-    printf("You entered:%s",name);
+    cout << "You entered:" << name;
     return 0;
 }

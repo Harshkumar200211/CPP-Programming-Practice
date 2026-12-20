@@ -1,4 +1,7 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 struct Product
 {
     int code;
@@ -8,6 +11,6 @@ int main()
 {
     struct Product p={20,149.5f};
     struct Product*ptr=&p;
-    printf("%d%.2f\n",ptr->code,ptr->price);
+    cout << ptr->code << fixed << setprecision(2) << ptr->price << "\n";
     return 0;
 }

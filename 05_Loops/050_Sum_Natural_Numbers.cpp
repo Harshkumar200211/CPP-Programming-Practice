@@ -1,14 +1,15 @@
 #include<iostream>
+using namespace std;
 int main()
 {
     int i;
     int n;
     long long sum=0;
-    printf("Enter a positive number: ");
-    scanf("%d",&n);
+    cout << "Enter a positive number: ";
+    cin >> n;
     if(n<0)
     {
-        printf("Enter a non-negative number\n");
+        cout << "Enter a non-negative number\n";
         return 1;
     }
     for(i=1;i<=n;i++)

@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int fib(int n)
 {
     if(n<=1)
@@ -11,16 +13,16 @@ int main()
 {
     int i;
     int n;
-    printf("Enter input values: ");
-    scanf("%d",&n);
+    cout << "Enter input values: ";
+    cin >> n;
     if(n<0 || n>40)
     {
         return 1;
     }
     for(i=0;i<n;i++)
     {
-        printf("%d ",fib(i));
+        cout << fib(i) << " ";
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

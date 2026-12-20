@@ -1,10 +1,12 @@
-#include<stdio.h>
-#include<string.h>
+#include <iostream>
+#include <cstdio>
+#include <cstring>
+using namespace std;
 int main()
 {
     int i;
     char s[100];
-    printf("Enter string input: ");
+    cout << "Enter string input: ";
     fgets(s,sizeof(s),stdin);
     size_t n=strcspn(s,"\n");
     for(i=(int)n-1;i>=0;i--)

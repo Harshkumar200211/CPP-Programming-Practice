@@ -1,17 +1,20 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int a[5],sum=0;
-    printf("Enter array elements: ");
+    cout << "Enter array elements: ";
     for(i=0;i<5;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     for(i=0;i<5;i++)
     {
         sum+=a[i];
     }
-    printf("Average=%.2f\n",sum/5.0);
+    cout << "Average=" << fixed << setprecision(2) << sum/5.0 << "\n";
     return 0;
 }

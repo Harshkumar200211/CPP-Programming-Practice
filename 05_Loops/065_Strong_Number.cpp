@@ -1,10 +1,12 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int n,x,sum=0;
-    printf("Enter a number or range: ");
-    scanf("%d",&n);
+    cout << "Enter a number or range: ";
+    cin >> n;
     if(n<0)
     {
         return 1;
@@ -20,6 +22,6 @@ int main()
         sum+=f;
         x/=10;
     }while(x);
-    printf("%s\n",sum==n?"Strong":"Not strong");
+    cout << (sum == n ? "Strong" : "Not strong") << "\n";
     return 0;
 }

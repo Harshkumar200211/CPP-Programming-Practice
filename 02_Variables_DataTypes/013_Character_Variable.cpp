@@ -1,8 +1,10 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     char section='B';
-    printf("Section=%c\n",section);
+    cout << "Section=" << section << "\n";
     return 0;
 }

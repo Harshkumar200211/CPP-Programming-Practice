@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     unsigned int n,bits[32],i=0;
-    printf("Enter a number: ");
-    scanf("%u",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     if(n==0)
     {
         puts("0");
@@ -16,8 +18,8 @@ int main()
     }
     while(i)
     {
-        printf("%u",bits[--i]);
+        cout << bits[--i];
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

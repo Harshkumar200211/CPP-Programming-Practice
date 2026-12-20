@@ -1,17 +1,9 @@
-# Running Guide
+﻿# Running Guide
 
-## VS Code
-1. Open D:\C++ Programming as the workspace.
-2. Open any numbered .cpp file.
-3. Press Ctrl+Shift+B to build the active file.
-4. Run the generated executable from Build\<TopicFolder>\.
+1. Install MinGW-w64 and make sure `g++` is available in PATH.
+2. Open this repository folder in Visual Studio Code.
+3. Open a `.cpp` file from the desired topic folder.
+4. Open the integrated terminal and compile the active file with `g++ -std=c++17 -Wall -Wextra -Werror`.
+5. Run the generated executable from the terminal.
 
-## PowerShell
-Build the complete library:
-    Set-Location 'D:\C++ Programming'
-    .\Compile-All.ps1
-
-Run one program:
-    .\Build\01_Basic_Syntax\001_Hello_World.exe
-
-Each source file is an independent program and contains its own main().
+Use `Compile-All.ps1` to compile every source file into the `Build` directory. Each source file is an independent program.

@@ -1,15 +1,17 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 void countDown(int n)
 {
     if(n==0)
     {
     }
-    printf("%d ",n);
+    cout << n << " ";
     countDown(n-1);
 }
 int main()
 {
     countDown(5);
-    printf("\n");
+    cout << "\n";
     return 0;
 }

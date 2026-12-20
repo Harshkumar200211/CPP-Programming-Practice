@@ -1,11 +1,13 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int a=20,b=6;
-    printf("Add=%d\n",a+b);
-    printf("Subtract=%d\n",a-b);
-    printf("Multiply=%d\n",a*b);
-    printf("Divide=%d\n",a/b);
-    printf("Remainder=%d\n",a%b);
+    cout << "Add=" << a+b << "\n";
+    cout << "Subtract=" << a-b << "\n";
+    cout << "Multiply=" << a*b << "\n";
+    cout << "Divide=" << a/b << "\n";
+    cout << "Remainder=" << a%b << "\n";
     return 0;
 }

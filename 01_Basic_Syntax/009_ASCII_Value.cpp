@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     char ch='A';
-    printf("Character=%c\n",ch);
-    printf("ASCII=%d\n",ch);
+    cout << "Character=" << ch << "\n";
+    cout << "ASCII=" << ch << "\n";
     return 0;
 }

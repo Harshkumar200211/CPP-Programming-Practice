@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i,j;
@@ -6,9 +8,9 @@ int main()
     {
         for(j=0;j<i;j++)
         {
-            printf("%c ",'A'+j);
+            cout << 'A'+j << " ";
         }
-        printf("\n");
+        cout << "\n";
     }
     return 0;
 }

@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 void swap(int*a,int*b)
 {
     int t=*a;
@@ -9,6 +11,6 @@ int main()
 {
     int x=12,y=30;
     swap(&x,&y);
-    printf("%d%d\n",x,y);
+    cout << x << y << "\n";
     return 0;
 }

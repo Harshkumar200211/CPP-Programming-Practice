@@ -1,11 +1,13 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int a=5,b=3;
-    printf("AND=%d\n",a&b);
-    printf("OR=%d\n",a|b);
-    printf("XOR=%d\n",a^b);
-    printf("Left shift=%d\n",a<<1);
-    printf("Right shift=%d\n",a>>1);
+    cout << "AND=" << (a & b) << "\n";
+    cout << "OR=" << (a | b) << "\n";
+    cout << "XOR=" << (a ^ b) << "\n";
+    cout << "Left shift=" << (a << 1) << "\n";
+    cout << "Right shift=" << (a >> 1) << "\n";
     return 0;
 }

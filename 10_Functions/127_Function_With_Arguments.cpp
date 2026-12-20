@@ -1,7 +1,9 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 void displaySum(int a,int b)
 {
-    printf("Sum=%d\n",a+b);
+    cout << "Sum=" << a+b << "\n";
 }
 int main()
 {

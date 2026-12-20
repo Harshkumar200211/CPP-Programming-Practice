@@ -1,10 +1,12 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i,j;
     int n,x,d=0,sum=0;
-    printf("Enter a number: ");
-    scanf("%d",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     if(n<0)
     {
         return 1;
@@ -31,6 +33,6 @@ int main()
         }
         sum+=p;
     }
-    printf("%s\n",sum==n?"Disarium":"Not Disarium");
+    cout << (sum == n ? "Disarium" : "Not Disarium") << "\n";
     return 0;
 }

@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int digitSum(int n)
 {
     if(n==0)
@@ -10,12 +12,12 @@ int digitSum(int n)
 int main()
 {
     int n;
-    printf("Enter input values: ");
-    scanf("%d",&n);
+    cout << "Enter input values: ";
+    cin >> n;
     if(n<0)
     {
         n=-n;
     }
-    printf("Sum=%d\n",digitSum(n));
+    cout << "Sum=" << digitSum(n) << "\n";
     return 0;
 }

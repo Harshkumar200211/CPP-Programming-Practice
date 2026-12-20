@@ -1,8 +1,11 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     float price=99.50f;
-    printf("%.2f\n",price);
+    cout << fixed << setprecision(2) << price << "\n";
     return 0;
 }

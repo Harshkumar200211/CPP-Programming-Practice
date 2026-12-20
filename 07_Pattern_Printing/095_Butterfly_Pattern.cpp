@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i,j,s;
@@ -7,33 +9,33 @@ int main()
     {
         for(j=1;j<=i;j++)
         {
-            printf("*");
+            cout << "*";
         }
         for(s=1;s<=2*(n-i);s++)
         {
-            printf(" ");
+            cout << " ";
         }
         for(j=1;j<=i;j++)
         {
-            printf("*");
+            cout << "*";
         }
-        printf("\n");
+        cout << "\n";
     }
     for(i=n;i>=1;i--)
     {
         for(j=1;j<=i;j++)
         {
-            printf("*");
+            cout << "*";
         }
         for(s=1;s<=2*(n-i);s++)
         {
-            printf(" ");
+            cout << " ";
         }
         for(j=1;j<=i;j++)
         {
-            printf("*");
+            cout << "*";
         }
-        printf("\n");
+        cout << "\n";
     }
     return 0;
 }

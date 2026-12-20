@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
-    printf("Name: Harsh\n");
-    printf("Course: Computer Science\n");
-    printf("Language: C\n");
+    cout << "Name: Harsh\n";
+    cout << "Course: Computer Science\n";
+    cout << "Language: C\n";
     return 0;
 }

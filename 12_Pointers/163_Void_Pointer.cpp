@@ -1,8 +1,10 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n=25;
     void*p=&n;
-    printf("Value=%d\n",*(int*)p);
+    cout << "Value=" << *(int*)p << "\n";
     return 0;
 }

@@ -1,11 +1,13 @@
-#include<ctype.h>
-#include<stdio.h>
+#include <iostream>
+#include <cctype>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     char s[300];
     int words=0,in=0;
-    printf("Enter string input: ");
+    cout << "Enter string input: ";
     fgets(s,sizeof(s),stdin);
     for(i=0;s[i];i++)
     {
@@ -19,6 +21,6 @@ int main()
             in=1;
         }
     }
-    printf("Words=%d\n",words);
+    cout << "Words=" << words << "\n";
     return 0;
 }

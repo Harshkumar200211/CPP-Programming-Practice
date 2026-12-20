@@ -1,4 +1,5 @@
 #include<iostream>
+using namespace std;
 unsigned long long factorial(int n)
 {
     int i;
@@ -12,8 +13,8 @@ unsigned long long factorial(int n)
 int main()
 {
     int n;
-    printf("Enter function input values: ");
-    scanf("%d",&n);
+    cout << "Enter function input values: ";
+    cin >> n;
     if(n<0 || n>20)
     {
         return 1;

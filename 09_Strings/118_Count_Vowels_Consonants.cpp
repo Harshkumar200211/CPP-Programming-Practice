@@ -1,10 +1,12 @@
-#include<ctype.h>
-#include<stdio.h>
+#include <iostream>
+#include <cctype>
+#include <cstdio>
+using namespace std;
 int main()
 {
     char s[200];
     int v=0,c=0,i;
-    printf("Enter string input: ");
+    cout << "Enter string input: ";
     fgets(s,sizeof(s),stdin);
     for(i=0;s[i];i++)
     {
@@ -21,6 +23,6 @@ int main()
             }
         }
     }
-    printf("Vowels=%d Consonants=%d\n",v,c);
+    cout << "Vowels=" << v << " Consonants=" << c << "\n";
     return 0;
 }

@@ -1,5 +1,7 @@
-#include<ctype.h>
-#include<stdio.h>
+#include <iostream>
+#include <cctype>
+#include <cstdio>
+using namespace std;
 int main()
 {
     FILE*fp=fopen("sample.txt","r");
@@ -30,6 +32,6 @@ int main()
         lines++;
     }
     fclose(fp);
-    printf("Words=%d Lines=%d\n",words,lines);
+    cout << "Words=" << words << " Lines=" << lines << "\n";
     return 0;
 }

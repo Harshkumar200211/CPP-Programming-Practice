@@ -1,11 +1,13 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
 int main()
 {
     int i;
     int n;
-    printf("Enter required values: ");
-    scanf("%d",&n);
+    cout << "Enter required values: ";
+    cin >> n;
     if(n<1 || n>100)
     {
         return 1;
@@ -17,14 +19,14 @@ int main()
     }
     for(i=0;i<n;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     long sum=0;
     for(i=0;i<n;i++)
     {
         sum+=a[i];
     }
-    printf("Sum=%ld\n",sum);
+    cout << "Sum=" << sum << "\n";
     free(a);
     return 0;
 }

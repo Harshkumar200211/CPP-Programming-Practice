@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n,product=1;
-    printf("Enter a number: ");
-    scanf("%d",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     if(n<0)
     {
         n=-n;
@@ -17,6 +19,6 @@ int main()
         product*=n%10;
         n/=10;
     }
-    printf("Product=%d\n",product);
+    cout << "Product=" << product << "\n";
     return 0;
 }

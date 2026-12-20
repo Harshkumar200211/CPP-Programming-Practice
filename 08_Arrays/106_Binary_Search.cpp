@@ -1,14 +1,16 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int a[5],key,l=0,r=4,mid;
-    printf("Enter array elements: ");
+    cout << "Enter array elements: ";
     for(i=0;i<5;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
-    scanf("%d",&key);
+    cin >> key;
     while(l<=r)
     {
         mid=l+(r-l)/2;
@@ -26,11 +28,11 @@ int main()
     }
     if(l<=r)
     {
-        printf("Found at index%d\n",mid);
+        cout << "Found at index" << mid << "\n";
     }
     else
     {
-        printf("Not found\n");
+        cout << "Not found\n";
     }
     return 0;
 }

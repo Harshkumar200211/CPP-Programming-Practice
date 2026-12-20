@@ -1,12 +1,14 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n,sq,p=1,x;
-    printf("Enter a number: ");
-    scanf("%d",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     if(n<0 || n>46340)
     {
-        printf("Enter a number between 0 and 46340\n");
+        cout << "Enter a number between 0 and 46340\n";
         return 1;
     }
     sq=n*n;
@@ -14,6 +16,6 @@ int main()
     {
         p*=10;
     }
-    printf("%s\n",sq%p==n?"Automorphic":"Not automorphic");
+    cout << (sq % p == n ? "Automorphic" : "Not automorphic") << "\n";
     return 0;
 }

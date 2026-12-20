@@ -1,11 +1,13 @@
-#include<stdio.h>
-#include<string.h>
+#include <iostream>
+#include <cstdio>
+#include <cstring>
+using namespace std;
 int main()
 {
     int i;
     char n[100];
-    printf("Enter a number: ");
-    scanf("%99s",n);
+    cout << "Enter a number: ";
+    cin >> n;
     int start=n[0]=='+'?1:0,found=0;
     for(i=start;n[i];i++)
     {
@@ -18,6 +20,6 @@ int main()
             found=1;
         }
     }
-    printf("%s\n",found?"Duck number":"Not duck number");
+    cout << (found ? "Duck number" : "Not duck number") << "\n";
     return 0;
 }

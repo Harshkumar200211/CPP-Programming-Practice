@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n,x,sum=0;
-    printf("Enter a number: ");
-    scanf("%d",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     if(n<=0)
     {
         return 1;
@@ -14,6 +16,6 @@ int main()
         sum+=x%10;
         x/=10;
     }
-    printf("%s\n",n%sum==0?"Harshad":"Not Harshad");
+    cout << (n % sum == 0 ? "Harshad" : "Not Harshad") << "\n";
     return 0;
 }

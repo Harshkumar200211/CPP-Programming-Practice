@@ -1,5 +1,7 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
 struct Node
 {
     int data;
@@ -10,15 +12,15 @@ int main()
     int i;
     struct Node*head=NULL,*tail=NULL;
     int n,x;
-    printf("Enter input values: ");
-    scanf("%d",&n);
+    cout << "Enter input values: ";
+    cin >> n;
     if(n<0 || n>100)
     {
         return 1;
     }
     for(i=0;i<n;i++)
     {
-        scanf("%d",&x);
+        cin >> x;
         struct Node*p=static_cast<Node*>(malloc(sizeof(*p)));
         if(!p)
         {
@@ -38,9 +40,9 @@ int main()
     }
     for(struct Node*p=head;p;p=p->next)
     {
-        printf("%d ",p->data);
+        cout << p->data << " ";
     }
-    printf("\n");
+    cout << "\n";
     while(head)
     {
         struct Node*t=head;

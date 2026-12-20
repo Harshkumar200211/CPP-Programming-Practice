@@ -1,10 +1,12 @@
-#include<ctype.h>
-#include<stdio.h>
+#include <iostream>
+#include <cctype>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     char s[200];
-    printf("Enter string input: ");
+    cout << "Enter string input: ";
     fgets(s,sizeof(s),stdin);
     for(i=0;s[i];i++)
     {

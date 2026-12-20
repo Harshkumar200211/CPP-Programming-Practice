@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 #define SIZE 5
 int main()
 {
@@ -6,8 +8,8 @@ int main()
     int q[SIZE],front=0,rear=-1,ch,v;
     do
     {
-        printf("1.Enqueue 2.Dequeue 3.Display 0.Exit: ");
-        scanf("%d",&ch);
+        cout << "1.Enqueue 2.Dequeue 3.Display 0.Exit: ";
+        cin >> ch;
         if(ch==1)
         {
             if(rear==SIZE-1)
@@ -16,7 +18,7 @@ int main()
             }
             else
             {
-                scanf("%d",&v);
+                cin >> v;
                 q[++rear]=v;
             }
         }
@@ -28,16 +30,16 @@ int main()
             }
             else
             {
-                printf("Removed=%d\n",q[front++]);
+                cout << "Removed=" << q[front++] << "\n";
             }
         }
         else if(ch==3)
         {
             for(i=front;i<=rear;i++)
             {
-                printf("%d ",q[i]);
+                cout << q[i] << " ";
             }
-            printf("\n");
+            cout << "\n";
         }
     }while(ch!=0);
     return 0;

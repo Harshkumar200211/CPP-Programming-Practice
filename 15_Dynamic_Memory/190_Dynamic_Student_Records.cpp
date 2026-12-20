@@ -1,5 +1,8 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
 struct Student
 {
     int roll;
@@ -9,8 +12,8 @@ int main()
 {
     int i;
     int n;
-    printf("Enter required values: ");
-    scanf("%d",&n);
+    cout << "Enter required values: ";
+    cin >> n;
     if(n<1 || n>100)
     {
         return 1;
@@ -22,11 +25,11 @@ int main()
     }
     for(i=0;i<n;i++)
     {
-        scanf("%d%f",&s[i].roll,&s[i].marks);
+        cin >> s[i].roll >> s[i].marks;
     }
     for(i=0;i<n;i++)
     {
-        printf("%d%.2f\n",s[i].roll,s[i].marks);
+        cout << s[i].roll << fixed << setprecision(2) << s[i].marks << "\n";
     }
     free(s);
     return 0;

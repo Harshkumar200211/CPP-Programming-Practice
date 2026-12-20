@@ -1,7 +1,9 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n=50;
-    printf("Value=%d\nAddress=%p\n",n,(void*)&n);
+    cout << "Value=" << n << "\nAddress=" << (void*)&n << "\n";
     return 0;
 }

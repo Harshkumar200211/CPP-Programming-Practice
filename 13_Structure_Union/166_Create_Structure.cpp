@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 struct Book
 {
     int id;
@@ -7,6 +9,6 @@ struct Book
 int main()
 {
     struct Book b={1,"C Programming"};
-    printf("ID=%d Title=%s\n",b.id,b.title);
+    cout << "ID=" << b.id << " Title=" << b.title << "\n";
     return 0;
 }

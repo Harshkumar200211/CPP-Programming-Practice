@@ -1,9 +1,12 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     int total=7,count=2;
     float average=(float)total/count;
-    printf("Average=%.2f\n",average);
+    cout << "Average=" << fixed << setprecision(2) << average << "\n";
     return 0;
 }

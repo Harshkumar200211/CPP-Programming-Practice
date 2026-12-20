@@ -1,4 +1,7 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 double power(double x,int n)
 {
     if(n==0)
@@ -15,12 +18,12 @@ int main()
 {
     double x;
     int n;
-    printf("Enter input values: ");
-    scanf("%lf%d",&x,&n);
+    cout << "Enter input values: ";
+    cin >> x >> n;
     if(x==0 && n<0)
     {
         return 1;
     }
-    printf("%.6f\n",power(x,n));
+    cout << fixed << setprecision(6) << power(x,n) << "\n";
     return 0;
 }

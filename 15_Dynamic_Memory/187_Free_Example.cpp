@@ -1,5 +1,7 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
 int main()
 {
     int*p=static_cast<int*>(malloc(sizeof(int)));
@@ -8,7 +10,7 @@ int main()
         return 1;
     }
     *p=50;
-    printf("Value=%d\n",*p);
+    cout << "Value=" << *p << "\n";
     free(p);
     p=NULL;
     puts("Memory released");

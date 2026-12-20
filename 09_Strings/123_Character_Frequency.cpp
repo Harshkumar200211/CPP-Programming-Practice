@@ -1,12 +1,14 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     char s[200],key;
     int count=0;
-    printf("Enter string input: ");
+    cout << "Enter string input: ";
     fgets(s,sizeof(s),stdin);
-    scanf("%c",&key);
+    cin >> key;
     for(i=0;s[i];i++)
     {
         if(s[i]==key)
@@ -14,6 +16,6 @@ int main()
             count++;
         }
     }
-    printf("Frequency=%d\n",count);
+    cout << "Frequency=" << count << "\n";
     return 0;
 }

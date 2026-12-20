@@ -1,8 +1,11 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     float temperature=36.5f;
-    printf("Temperature=%.1f\n",temperature);
+    cout << "Temperature=" << fixed << setprecision(1) << temperature << "\n";
     return 0;
 }

@@ -1,10 +1,11 @@
 #include<iostream>
+using namespace std;
 int main()
 {
     int n;
     long long rev=0;
-    printf("Enter a number or range: ");
-    scanf("%d",&n);
+    cout << "Enter a number or range: ";
+    cin >> n;
     int sign=n<0?-1:1;
     int x=n<0?-n:n;
     while(x)

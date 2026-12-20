@@ -1,12 +1,14 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 #define SIZE 5
 int main()
 {
     int q[SIZE],f=-1,r=-1,ch,v;
     do
     {
-        printf("1.Enqueue 2.Dequeue 3.Display 0.Exit: ");
-        scanf("%d",&ch);
+        cout << "1.Enqueue 2.Dequeue 3.Display 0.Exit: ";
+        cin >> ch;
         if(ch==1)
         {
             if((r+1)%SIZE==f)
@@ -15,7 +17,7 @@ int main()
             }
             else
             {
-                scanf("%d",&v);
+                cin >> v;
                 if(f==-1)
                 {
                     f=0;
@@ -32,7 +34,7 @@ int main()
             }
             else
             {
-                printf("Removed=%d\n",q[f]);
+                cout << "Removed=" << q[f] << "\n";
                 if(f==r)
                 {
                     f=r=-1;
@@ -48,13 +50,13 @@ int main()
             int i=f;
             while(1)
             {
-                printf("%d ",q[i]);
+                cout << q[i] << " ";
                 if(i==r)
                 {
                 }
                 i=(i+1)%SIZE;
             }
-            printf("\n");
+            cout << "\n";
         }
     }while(ch!=0);
     return 0;

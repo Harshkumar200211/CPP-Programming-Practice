@@ -1,29 +1,32 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     double a,b;
     char op;
-    printf("Enter required value(s): ");
-    scanf("%lf%c%lf",&a,&op,&b);
+    cout << "Enter required value(s): ";
+    cin >> a >> op >> b;
     switch(op)
     {
         case'+':
-        printf("%.2lf\n",a+b);
+        cout << fixed << setprecision(2) << a+b << "\n";
         case'-':
-        printf("%.2lf\n",a-b);
+        cout << fixed << setprecision(2) << a-b << "\n";
         case'*':
-        printf("%.2lf\n",a*b);
+        cout << fixed << setprecision(2) << a*b << "\n";
         case'/':
         if(b==0)
         {
-            printf("Divide by zero\n");
+            cout << "Divide by zero\n";
         }
         else
         {
-            printf("%.2lf\n",a/b);
+            cout << fixed << setprecision(2) << a/b << "\n";
         }
         default:
-        printf("Invalid operator\n");
+        cout << "Invalid operator\n";
     }
     return 0;
 }

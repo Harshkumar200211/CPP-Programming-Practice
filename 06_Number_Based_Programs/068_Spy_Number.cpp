@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n,sum=0,product=1;
-    printf("Enter a number: ");
-    scanf("%d",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     if(n<0)
     {
         return 1;
@@ -19,6 +21,6 @@ int main()
         product*=d;
         n/=10;
     }
-    printf("%s\n",sum==product?"Spy":"Not spy");
+    cout << (sum == product ? "Spy" : "Not spy") << "\n";
     return 0;
 }

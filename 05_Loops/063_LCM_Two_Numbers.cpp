@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int a,b,x,y,t;
-    printf("Enter a number or range: ");
-    scanf("%d%d",&a,&b);
+    cout << "Enter a number or range: ";
+    cin >> a >> b;
     x=a;
     y=b;
     while(y)
@@ -14,11 +16,11 @@ int main()
     }
     if(a==0 || b==0)
     {
-        printf("LCM=0\n");
+        cout << "LCM=0\n";
     }
     else
     {
-        printf("LCM=%d\n",(a/x)*b);
+        cout << "LCM=" << (a/x)*b << "\n";
     }
     return 0;
 }

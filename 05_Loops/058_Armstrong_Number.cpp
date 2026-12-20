@@ -1,13 +1,15 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int n,x,digits=0,sum=0;
-    printf("Enter a number or range: ");
-    scanf("%d",&n);
+    cout << "Enter a number or range: ";
+    cin >> n;
     if(n<0)
     {
-        printf("Not Armstrong\n");
+        cout << "Not Armstrong\n";
         return 0;
     }
     x=n;
@@ -27,6 +29,6 @@ int main()
         sum+=p;
         x/=10;
     }while(x);
-    printf("%s\n",sum==n?"Armstrong":"Not Armstrong");
+    cout << (sum == n ? "Armstrong" : "Not Armstrong") << "\n";
     return 0;
 }

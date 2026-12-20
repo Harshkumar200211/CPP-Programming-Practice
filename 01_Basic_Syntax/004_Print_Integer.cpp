@@ -1,8 +1,10 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     int number=100;
-    printf("%d\n",number);
+    cout << number << "\n";
     return 0;
 }

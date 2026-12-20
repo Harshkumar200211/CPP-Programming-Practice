@@ -1,21 +1,23 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i,j,k;
     int a[2][2],b[2][2],sum[2][2],mul[2][2]={0};
-    printf("Enter array elements: ");
+    cout << "Enter array elements: ";
     for(i=0;i<2;i++)
     {
         for(j=0;j<2;j++)
         {
-            scanf("%d",&a[i][j]);
+            cin >> a[i][j];
         }
     }
     for(i=0;i<2;i++)
     {
         for(j=0;j<2;j++)
         {
-            scanf("%d",&b[i][j]);
+            cin >> b[i][j];
         }
     }
     for(i=0;i<2;i++)
@@ -32,12 +34,12 @@ int main()
     puts("Addition:");
     for(i=0;i<2;i++)
     {
-        printf("%d%d\n",sum[i][0],sum[i][1]);
+        cout << sum[i][0] << sum[i][1] << "\n";
     }
     puts("Multiplication:");
     for(i=0;i<2;i++)
     {
-        printf("%d%d\n",mul[i][0],mul[i][1]);
+        cout << mul[i][0] << mul[i][1] << "\n";
     }
     return 0;
 }

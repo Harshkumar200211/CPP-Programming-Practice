@@ -1,20 +1,22 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int a,b,c;
-    printf("Enter required value(s): ");
-    scanf("%d%d%d",&a,&b,&c);
+    cout << "Enter required value(s): ";
+    cin >> a >> b >> c;
     if(a<=b && a<=c)
     {
-        printf("Smallest=%d\n",a);
+        cout << "Smallest=" << a << "\n";
     }
     else if(b<=a && b<=c)
     {
-        printf("Smallest=%d\n",b);
+        cout << "Smallest=" << b << "\n";
     }
     else
     {
-        printf("Smallest=%d\n",c);
+        cout << "Smallest=" << c << "\n";
     }
     return 0;
 }

@@ -1,10 +1,13 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     float p,r,t,si;
-    printf("Enter principal rate time: ");
-    scanf("%f%f%f",&p,&r,&t);
+    cout << "Enter principal rate time: ";
+    cin >> p >> r >> t;
     si=p*r*t/100;
-    printf("Simple Interest=%.2f\n",si);
+    cout << "Simple Interest=" << fixed << setprecision(2) << si << "\n";
     return 0;
 }

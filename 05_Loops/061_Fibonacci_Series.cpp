@@ -1,11 +1,12 @@
 #include<iostream>
+using namespace std;
 int main()
 {
     int i;
     int n;
     long long a=0,b=1,c;
-    printf("Enter a number or range: ");
-    scanf("%d",&n);
+    cout << "Enter a number or range: ";
+    cin >> n;
     if(n<0 || n>90)
     {
         return 1;
@@ -17,6 +18,6 @@ int main()
         a=b;
         b=c;
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

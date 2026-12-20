@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i,s,j;
@@ -7,14 +9,14 @@ int main()
         int v=1;
         for(s=0;s<5-i;s++)
         {
-            printf(" ");
+            cout << " ";
         }
         for(j=0;j<=i;j++)
         {
-            printf("%d ",v);
+            cout << v << " ";
             v=v*(i-j)/(j+1);
         }
-        printf("\n");
+        cout << "\n";
     }
     return 0;
 }

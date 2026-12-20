@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
@@ -6,8 +8,8 @@ int main()
     int (*p)[3]=&a;
     for(i=0;i<3;i++)
     {
-        printf("%d ",(*p)[i]);
+        cout << (*p)[i] << " ";
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

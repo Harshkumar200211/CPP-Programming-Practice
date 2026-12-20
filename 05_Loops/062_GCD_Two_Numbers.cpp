@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int a,b,t;
-    printf("Enter a number or range: ");
-    scanf("%d%d",&a,&b);
+    cout << "Enter a number or range: ";
+    cin >> a >> b;
     if(a<0)
     {
         a=-a;
@@ -18,6 +20,6 @@ int main()
         a=b;
         b=t;
     }
-    printf("GCD=%d\n",a);
+    cout << "GCD=" << a << "\n";
     return 0;
 }

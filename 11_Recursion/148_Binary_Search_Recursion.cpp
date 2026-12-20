@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int search(int a[],int l,int r,int key)
 {
     if(l>r)
@@ -19,8 +21,8 @@ int search(int a[],int l,int r,int key)
 int main()
 {
     int a[]={2,4,6,8,10},key;
-    printf("Enter input values: ");
-    scanf("%d",&key);
-    printf("Index=%d\n",search(a,0,4,key));
+    cout << "Enter input values: ";
+    cin >> key;
+    cout << "Index=" << search(a,0,4,key) << "\n";
     return 0;
 }

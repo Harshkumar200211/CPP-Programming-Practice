@@ -1,4 +1,7 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 struct Employee
 {
     int id;
@@ -8,6 +11,6 @@ struct Employee
 int main()
 {
     struct Employee e={501,"Amit",35000};
-    printf("%d%s%.2lf\n",e.id,e.name,e.salary);
+    cout << e.id << e.name << fixed << setprecision(2) << e.salary << "\n";
     return 0;
 }

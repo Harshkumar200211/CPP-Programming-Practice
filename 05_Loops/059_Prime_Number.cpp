@@ -1,10 +1,12 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int n,prime=1;
-    printf("Enter a number or range: ");
-    scanf("%d",&n);
+    cout << "Enter a number or range: ";
+    cin >> n;
     if(n<2)
     {
         prime=0;
@@ -16,6 +18,6 @@ int main()
             prime=0;
         }
     }
-    printf("%s\n",prime?"Prime":"Not prime");
+    cout << (prime ? "Prime" : "Not prime") << "\n";
     return 0;
 }

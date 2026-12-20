@@ -1,13 +1,15 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 void change(int x)
 {
     x=100;
-    printf("Inside=%d\n",x);
+    cout << "Inside=" << x << "\n";
 }
 int main()
 {
     int a=10;
     change(a);
-    printf("Outside=%d\n",a);
+    cout << "Outside=" << a << "\n";
     return 0;
 }

@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 #define SIZE 5
 int main()
 {
@@ -6,8 +8,8 @@ int main()
     int stack[SIZE],top=-1,choice,value;
     do
     {
-        printf("1.Push 2.Pop 3.Display 0.Exit: ");
-        scanf("%d",&choice);
+        cout << "1.Push 2.Pop 3.Display 0.Exit: ";
+        cin >> choice;
         if(choice==1)
         {
             if(top==SIZE-1)
@@ -16,7 +18,7 @@ int main()
             }
             else
             {
-                scanf("%d",&value);
+                cin >> value;
                 stack[++top]=value;
             }
         }
@@ -28,16 +30,16 @@ int main()
             }
             else
             {
-                printf("Popped=%d\n",stack[top--]);
+                cout << "Popped=" << stack[top--] << "\n";
             }
         }
         else if(choice==3)
         {
             for(i=top;i>=0;i--)
             {
-                printf("%d ",stack[i]);
+                cout << stack[i] << " ";
             }
-            printf("\n");
+            cout << "\n";
         }
     }while(choice!=0);
     return 0;

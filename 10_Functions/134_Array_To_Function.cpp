@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int sumArray(int a[],int n)
 {
     int i;
@@ -12,6 +14,6 @@ int sumArray(int a[],int n)
 int main()
 {
     int a[]={2,4,6,8,10};
-    printf("Sum=%d\n",sumArray(a,5));
+    cout << "Sum=" << sumArray(a,5) << "\n";
     return 0;
 }

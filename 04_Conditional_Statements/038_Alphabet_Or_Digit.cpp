@@ -1,20 +1,22 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     char ch;
-    printf("Enter required value(s): ");
-    scanf("%c",&ch);
+    cout << "Enter required value(s): ";
+    cin >> ch;
     if((ch>='A' && ch<='Z') || (ch>='a' && ch<='z'))
     {
-        printf("Alphabet\n");
+        cout << "Alphabet\n";
     }
     else if(ch>='0' && ch<='9')
     {
-        printf("Digit\n");
+        cout << "Digit\n";
     }
     else
     {
-        printf("Special character\n");
+        cout << "Special character\n";
     }
     return 0;
 }

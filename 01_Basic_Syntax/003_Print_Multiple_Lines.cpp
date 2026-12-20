@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
-    printf("Welcome\n");
-    printf("Learn C Programming\n");
-    printf("Practice Every Day\n");
+    cout << "Welcome\n";
+    cout << "Learn C Programming\n";
+    cout << "Practice Every Day\n";
     return 0;
 }

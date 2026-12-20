@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int add(int a,int b)
 {
     return a+b;
@@ -6,6 +8,6 @@ int add(int a,int b)
 int main()
 {
     int (*operation)(int,int)=add;
-    printf("Sum=%d\n",operation(4,7));
+    cout << "Sum=" << operation(4,7) << "\n";
     return 0;
 }

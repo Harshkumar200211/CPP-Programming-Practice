@@ -1,9 +1,11 @@
-#include<stdio.h>
-#include<string.h>
+#include <iostream>
+#include <cstdio>
+#include <cstring>
+using namespace std;
 int main()
 {
     char a[200],b[100];
-    printf("Enter string input: ");
+    cout << "Enter string input: ";
     fgets(a,sizeof(a),stdin);
     fgets(b,sizeof(b),stdin);
     a[strcspn(a,"\n")]=0;

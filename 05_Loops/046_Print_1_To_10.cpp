@@ -1,11 +1,13 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     for(i=1;i<=10;i++)
     {
-        printf("%d ",i);
+        cout << i << " ";
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

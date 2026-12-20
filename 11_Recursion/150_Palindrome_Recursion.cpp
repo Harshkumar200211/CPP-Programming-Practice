@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int palindrome(char s[],int l,int r)
 {
     if(l>=r)
@@ -15,7 +17,7 @@ int main()
 {
     char s[100];
     int n=0;
-    printf("Enter input values: ");
+    cout << "Enter input values: ";
     fgets(s,sizeof(s),stdin);
     while(s[n] && s[n]!='\n')
     {

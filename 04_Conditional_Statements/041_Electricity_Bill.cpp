@@ -1,10 +1,13 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int units;
     float bill;
-    printf("Enter required value(s): ");
-    scanf("%d",&units);
+    cout << "Enter required value(s): ";
+    cin >> units;
     if(units<0)
     {
         return 1;
@@ -21,6 +24,6 @@ int main()
     {
         bill=400+(units-200)*4;
     }
-    printf("Bill=%.2f\n",bill);
+    cout << "Bill=" << fixed << setprecision(2) << bill << "\n";
     return 0;
 }

@@ -1,11 +1,14 @@
-#include<stdio.h>
+#include <iomanip>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     double base,result=1;
     int exp;
-    printf("Enter a number: ");
-    scanf("%lf%d",&base,&exp);
+    cout << "Enter a number: ";
+    cin >> base >> exp;
     if(base==0 && exp<0)
     {
         return 1;
@@ -19,6 +22,6 @@ int main()
     {
         result=1/result;
     }
-    printf("Result=%.6f\n",result);
+    cout << "Result=" << fixed << setprecision(6) << result << "\n";
     return 0;
 }

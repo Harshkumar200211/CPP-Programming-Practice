@@ -1,17 +1,19 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i,j;
     int a[10],n;
-    printf("Enter array elements: ");
-    scanf("%d",&n);
+    cout << "Enter array elements: ";
+    cin >> n;
     if(n<1 || n>10)
     {
         return 1;
     }
     for(i=0;i<n;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     for(i=0;i<n;i++)
     {
@@ -25,9 +27,9 @@ int main()
         }
         if(!duplicate)
         {
-            printf("%d ",a[i]);
+            cout << a[i] << " ";
         }
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

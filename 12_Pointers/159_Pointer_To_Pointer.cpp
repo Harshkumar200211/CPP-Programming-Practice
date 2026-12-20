@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n=42;
     int*p=&n;
     int**pp=&p;
-    printf("Value=%d\n",**pp);
+    cout << "Value=" << **pp << "\n";
     return 0;
 }

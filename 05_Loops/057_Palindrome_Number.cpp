@@ -1,12 +1,14 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n,x,rev=0;
-    printf("Enter a number or range: ");
-    scanf("%d",&n);
+    cout << "Enter a number or range: ";
+    cin >> n;
     if(n<0)
     {
-        printf("Not palindrome\n");
+        cout << "Not palindrome\n";
         return 0;
     }
     x=n;
@@ -15,6 +17,6 @@ int main()
         rev=rev*10+x%10;
         x/=10;
     }
-    printf("%s\n",n==rev?"Palindrome":"Not palindrome");
+    cout << (n == rev ? "Palindrome" : "Not palindrome") << "\n";
     return 0;
 }

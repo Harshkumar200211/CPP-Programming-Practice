@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
-    printf("Name\tAge\n");
-    printf("Harsh\t24\n");
-    printf("He said \"Hello\"\n");
+    cout << "Name\tAge\n";
+    cout << "Harsh\t24\n";
+    cout << "He said \"Hello\"\n";
     return 0;
 }

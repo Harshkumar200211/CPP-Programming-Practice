@@ -1,13 +1,15 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int a,b;
-    printf("Enter dividend and divisor: ");
-    if(scanf("%d%d",&a,&b)!=2 || b==0)
+    cout << "Enter dividend and divisor: ";
+    if(!(cin >> a >> b) || b==0)
     {
-        printf("Invalid input or zero divisor\n");
+        cout << "Invalid input or zero divisor\n";
         return 1;
     }
-    printf("Quotient=%d\nRemainder=%d\n",a/b,a%b);
+    cout << "Quotient=" << a/b << "\nRemainder=" << a%b << "\n";
     return 0;
 }

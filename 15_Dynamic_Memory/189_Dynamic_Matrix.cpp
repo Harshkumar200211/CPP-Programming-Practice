@@ -1,11 +1,13 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
 int main()
 {
     int i,j;
     int r,c;
-    printf("Enter required values: ");
-    scanf("%d%d",&r,&c);
+    cout << "Enter required values: ";
+    cin >> r >> c;
     if(r<1 || c<1 || r>20 || c>20)
     {
         return 1;
@@ -32,16 +34,16 @@ int main()
     {
         for(j=0;j<c;j++)
         {
-            scanf("%d",&a[i][j]);
+            cin >> a[i][j];
         }
     }
     for(i=0;i<r;i++)
     {
         for(j=0;j<c;j++)
         {
-            printf("%d ",a[i][j]);
+            cout << a[i][j] << " ";
         }
-        printf("\n");
+        cout << "\n";
     }
     for(i=0;i<r;i++)
     {

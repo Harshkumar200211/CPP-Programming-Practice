@@ -1,16 +1,18 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int year;
-    printf("Enter year: ");
-    scanf("%d",&year);
+    cout << "Enter year: ";
+    cin >> year;
     if(year%400==0 || (year%4==0 && year%100!=0))
     {
-        printf("Leap year\n");
+        cout << "Leap year\n";
     }
     else
     {
-        printf("Not a leap year\n");
+        cout << "Not a leap year\n";
     }
     return 0;
 }

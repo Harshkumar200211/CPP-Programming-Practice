@@ -1,12 +1,14 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int a[5],max;
-    printf("Enter array elements: ");
+    cout << "Enter array elements: ";
     for(i=0;i<5;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     max=a[0];
     for(i=1;i<5;i++)
@@ -16,6 +18,6 @@ int main()
             max=a[i];
         }
     }
-    printf("Largest=%d\n",max);
+    cout << "Largest=" << max << "\n";
     return 0;
 }

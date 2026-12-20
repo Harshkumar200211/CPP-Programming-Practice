@@ -1,4 +1,4 @@
-{
+﻿{
   "version": "2.0.0",
   "tasks": [
     {
@@ -10,20 +10,13 @@
         "-Wall",
         "-Wextra",
         "-Werror",
-        "\\${file}",
+        "${file}",
         "-o",
-        "\\${workspaceFolder}\\\\Build\\\\\\${relativeFileDirname}\\\\\\${fileBasenameNoExtension}.exe"
+        "${workspaceFolder}\\Build\\${relativeFileDirname}\\${fileBasenameNoExtension}.exe"
       ],
-      "options": {
-        "cwd": "\\${workspaceFolder}"
-      },
-      "problemMatcher": [
-        "$gcc"
-      ],
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      },
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "build", "isDefault": true },
       "detail": "Strict C++17 build; output stays in Build folder."
     }
   ]

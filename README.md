@@ -1,115 +1,67 @@
-<div align="center">
+﻿# C++ Programming Practice with OOP — 220 Programs
 
-# ⚙️ C++ Programming – 200 Practice Programs
+A student-focused C++17 practice library containing 200 programming-fundamentals exercises and 20 dedicated Object-Oriented Programming examples.
 
-**Simple setup and run guide for students**
+## Curriculum
 
-![Programs](https://img.shields.io/badge/Programs-200-brightgreen?style=for-the-badge) ![Topics](https://img.shields.io/badge/Topics-16-blue?style=for-the-badge)
+| Folder | Coverage | Programs |
+|---|---|---:|
+| `01_Basic_Syntax` | Output, literals and basic syntax | 001–010 |
+| `02_Variables_DataTypes` | Variables, types and conversions | 011–020 |
+| `03_Operators` | Arithmetic, relational, logical, bitwise and conditional operators | 021–030 |
+| `04_Conditional_Statements` | if/else and switch | 031–045 |
+| `05_Loops` | Iteration and number logic | 046–065 |
+| `06_Number_Based_Programs` | Number properties and conversions | 066–080 |
+| `07_Pattern_Printing` | Star, number and character patterns | 081–095 |
+| `08_Arrays` | Array operations and matrices | 096–110 |
+| `09_Strings` | String processing | 111–125 |
+| `10_Functions` | Function basics, parameters and pointers | 126–140 |
+| `11_Recursion` | Recursive algorithms | 141–150 |
+| `12_Pointers` | Pointers and pointer operations | 151–165 |
+| `13_Structure_Union` | Structures and unions | 166–175 |
+| `14_File_Handling` | File operations and records | 176–183 |
+| `15_Dynamic_Memory` | Dynamic allocation examples | 184–190 |
+| `16_Data_Structures_Advanced` | Stack, queue, linked list and sorting | 191–200 |
+| `17_OOP_Concepts` | Classes, objects, encapsulation, constructors, inheritance, polymorphism, abstraction, overloading, templates and exceptions | 201–220 |
 
-</div>
+## Requirements
 
-## 👋 Welcome!
+- Visual Studio Code
+- MinGW-w64 G++ compiler
+- C++17 support
 
-This repository contains 200 beginner-friendly C++ programs. Follow these steps to download, set up, and run your first program.
-
-## 1. Download the Programs
-
-1. Click the green **Code** button on this GitHub page.
-2. Select **Download ZIP**.
-3. Extract the downloaded ZIP file.
-4. Open the extracted project folder.
-
-## 2. Install the Required Software
-
-Install [Visual Studio Code](https://code.visualstudio.com/).
-
-Install **G++ (MinGW-w64)** using [MSYS2](https://www.msys2.org/). Complete the compiler installation and add its `bin` folder to Windows PATH. Reopen the terminal after changing PATH.
-
-Check G++ in PowerShell:
+Check the compiler:
 
 ```powershell
 g++ --version
 ```
 
-If a version number appears, G++ is ready.
+## Compile and run one program
 
-## 3. Open the Project in VS Code
-
-1. Open VS Code.
-2. Select **File → Open Folder**.
-3. Choose the extracted C++ project folder.
-4. In Explorer, open a topic folder.
-5. Open a `.cpp` file.
-
-## 4. Compile and Run Your First Program
-
-Open **Terminal → New Terminal** in VS Code.
-
-Move to the example folder:
+Open the project folder in VS Code, open a `.cpp` file, then use the integrated terminal. Example:
 
 ```powershell
-cd 04_Conditional_Statements
+g++ -std=c++17 -Wall -Wextra -Werror .\04_Conditional_Statements\031_Positive_Negative_Zero.cpp -o .\Build\031_Positive_Negative_Zero.exe
+.\Build\031_Positive_Negative_Zero.exe
 ```
 
-Compile the Even/Odd program:
+For an OOP example:
 
 ```powershell
-g++ -std=c++17 032_Even_Odd.cpp -o EvenOdd.exe
+g++ -std=c++17 -Wall -Wextra -Werror .\17_OOP_Concepts\202_Encapsulation.cpp -o .\Build\202_Encapsulation.exe
+.\Build\202_Encapsulation.exe
 ```
 
-Run it:
+## Build all programs
+
+Run from PowerShell:
 
 ```powershell
-.\EvenOdd.exe
+.\Compile-All.ps1
 ```
 
-Enter the requested number in the terminal and press Enter.
+Executables are stored under `Build/<TopicFolder>/`. Each source file is an independent program with its own `main()`; compile one source file at a time.
 
-## 5. Complete Topic Index
+## Learning note
 
-| No. | Folder | Topic | Program numbers |
-|:--:|---|---|:--:|
-| 01 | 01_Basic_Syntax | Basic syntax and output | 001–010 |
-| 02 | 02_Variables_DataTypes | Variables and data types | 011–020 |
-| 03 | 03_Operators | Operators | 021–030 |
-| 04 | 04_Conditional_Statements | if-else and switch | 031–045 |
-| 05 | 05_Loops | Loops | 046–065 |
-| 06 | 06_Number_Based_Programs | Number logic | 066–080 |
-| 07 | 07_Pattern_Printing | Patterns | 081–095 |
-| 08 | 08_Arrays | Arrays | 096–110 |
-| 09 | 09_Strings | Strings | 111–125 |
-| 10 | 10_Functions | Functions | 126–140 |
-| 11 | 11_Recursion | Recursion | 141–150 |
-| 12 | 12_Pointers | Pointers | 151–165 |
-| 13 | 13_Structure_Union | Structures and unions | 166–175 |
-| 14 | 14_File_Handling | File handling | 176–183 |
-| 15 | 15_Dynamic_Memory | Dynamic memory | 184–190 |
-| 16 | 16_Data_Structures_Advanced | Stack, queue and sorting | 191–200 |
-
-**Example:** Even/Odd program: `04_Conditional_Statements/032_Even_Odd.cpp`
-
-For all program names, open [PROGRAM_INDEX.md](PROGRAM_INDEX.md).
-
-## 6. Common Problems
-
-| Problem | Solution |
-|---|---|
-| `g++` is not recognised | Install G++, set Windows PATH, and reopen the terminal. |
-| File not found | Check that you are inside the correct topic folder. |
-| Program asks for input | Type the value in the terminal and press Enter. |
-| Window closes quickly | Run from the VS Code terminal instead of double-clicking the EXE. |
-| Compilation error | Read the first error and check the filename and command. |
-
-## 7. Helpful Resources
-
-- [PROGRAM_INDEX.md](PROGRAM_INDEX.md) — full list of program names and numbers.
-- [RUNNING_GUIDE.md](RUNNING_GUIDE.md) — additional instructions.
-- [CPP_AUDIT_REPORT.md](CPP_AUDIT_REPORT.md) — audit and verification notes.
-
-**Important:** Every numbered `.cpp` file is a separate program with its own `main()`. Compile and run one source file at a time. This collection focuses on programming fundamentals and is not a complete advanced OOP/STL course.
-
-<div align="center">
-
-### Happy Coding! ⚙️
-
-</div>
+The first 200 programs teach core programming constructs in C++ syntax using stream-based console input/output. The final 20 programs are dedicated OOP examples and demonstrate class-based design directly.

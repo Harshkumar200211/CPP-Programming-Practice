@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
@@ -6,6 +8,6 @@ int main()
     a=a+b;
     b=a-b;
     a=a-b;
-    printf("a=%d b=%d\n",a,b);
+    cout << "a=" << a << " b=" << b << "\n";
     return 0;
 }

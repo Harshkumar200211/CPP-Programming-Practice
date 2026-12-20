@@ -1,11 +1,13 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 struct Point
 {
     int x,y;
 };
 void display(struct Point p)
 {
-    printf("(%d,%d)\n",p.x,p.y);
+    cout << "(" << p.x << "," << p.y << ")\n";
 }
 int main()
 {

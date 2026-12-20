@@ -1,9 +1,11 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n,count=0;
-    printf("Enter a number: ");
-    scanf("%d",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     if(n<0)
     {
         n=-n;
@@ -17,6 +19,6 @@ int main()
         count++;
         n/=10;
     }
-    printf("Digits=%d\n",count);
+    cout << "Digits=" << count << "\n";
     return 0;
 }

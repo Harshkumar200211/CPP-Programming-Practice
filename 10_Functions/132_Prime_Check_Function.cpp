@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int isPrime(int n)
 {
     int i;
@@ -18,8 +20,8 @@ int isPrime(int n)
 int main()
 {
     int n;
-    printf("Enter a number: ");
-    scanf("%d",&n);
+    cout << "Enter a number: ";
+    cin >> n;
     puts(isPrime(n)?"Prime":"Not prime");
     return 0;
 }

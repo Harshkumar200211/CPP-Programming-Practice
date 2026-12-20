@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
@@ -15,8 +17,8 @@ int main()
     }
     for(i=0;i<n;i++)
     {
-        printf("%d ",a[i]);
+        cout << a[i] << " ";
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

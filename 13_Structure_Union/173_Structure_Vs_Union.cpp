@@ -1,4 +1,6 @@
+#include <iomanip>
 #include<iostream>
+using namespace std;
 struct DataS
 {
     int i;
@@ -15,7 +17,7 @@ int main()
     union DataU u;
     u.i=10;
     std::cout<<"Structure size="<<sizeof(s)<<" Union size="<<sizeof(u)<<std::endl;
-    printf("Structure values=%d%.1f\n",s.i,s.f);
-    printf("Union active integer=%d\n",u.i);
+    cout << "Structure values=" << s.i << fixed << setprecision(1) << s.f << "\n";
+    cout << "Union active integer=" << u.i << "\n";
     return 0;
 }

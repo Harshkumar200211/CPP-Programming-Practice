@@ -1,10 +1,12 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n,d;
     int start,end;
-    printf("Enter a number or range: ");
-    scanf("%d%d",&start,&end);
+    cout << "Enter a number or range: ";
+    cin >> start >> end;
     for(n=start;n<=end;n++)
     {
         int prime=n>=2;
@@ -17,9 +19,9 @@ int main()
         }
         if(prime)
         {
-            printf("%d ",n);
+            cout << n << " ";
         }
     }
-    printf("\n");
+    cout << "\n";
     return 0;
 }

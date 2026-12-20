@@ -1,8 +1,10 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     char grade='A';
-    printf("%c\n",grade);
+    cout << grade << "\n";
     return 0;
 }

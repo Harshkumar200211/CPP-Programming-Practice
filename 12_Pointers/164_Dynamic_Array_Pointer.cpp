@@ -1,11 +1,13 @@
-#include<stdio.h>
-#include<stdlib.h>
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
 int main()
 {
     int i;
     int n;
-    printf("Enter input values: ");
-    scanf("%d",&n);
+    cout << "Enter input values: ";
+    cin >> n;
     if(n<1 || n>100)
     {
         return 1;
@@ -17,13 +19,13 @@ int main()
     }
     for(i=0;i<n;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     for(i=0;i<n;i++)
     {
-        printf("%d ",a[i]);
+        cout << a[i] << " ";
     }
-    printf("\n");
+    cout << "\n";
     free(a);
     return 0;
 }

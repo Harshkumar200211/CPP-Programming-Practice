@@ -1,13 +1,15 @@
-#include<limits.h>
-#include<stdio.h>
+#include <iostream>
+#include <climits>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int i;
     int a[5],max=INT_MIN,second=INT_MIN;
-    printf("Enter array elements: ");
+    cout << "Enter array elements: ";
     for(i=0;i<5;i++)
     {
-        scanf("%d",&a[i]);
+        cin >> a[i];
     }
     for(i=0;i<5;i++)
     {
@@ -23,11 +25,11 @@ int main()
     }
     if(second==INT_MIN)
     {
-        printf("No distinct second largest\n");
+        cout << "No distinct second largest\n";
     }
     else
     {
-        printf("Second largest=%d\n",second);
+        cout << "Second largest=" << second << "\n";
     }
     return 0;
 }

@@ -1,11 +1,12 @@
-{
-  "program_count": 200,
-  "topic_folder_count": 16,
-  "numbering_complete": true,
-  "missing_numbers": [],
-  "duplicate_numbers": 0,
-  "files_without_main": [],
-  "empty_files": [],
-  "exact_duplicate_groups": [],
-  "build_exe_count": 200
+﻿{
+    "source_count":  220,
+    "topic_folder_count":  17,
+    "numbering_complete":  true,
+    "missing_main_count":  0,
+    "missing_main":  [
+
+                     ],
+    "printf_scanf_calls_remaining":  0,
+    "oop_program_count":  20,
+    "build_executable_count":  220
 }

@@ -1,24 +1,26 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     char ch;
-    printf("Enter alphabet: ");
-    scanf("%c",&ch);
+    cout << "Enter alphabet: ";
+    cin >> ch;
     if(ch>='A' && ch<='Z')
     {
         ch+=32;
     }
     if(ch<'a' || ch>'z')
     {
-        printf("Not an alphabet\n");
+        cout << "Not an alphabet\n";
     }
     else if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u')
     {
-        printf("Vowel\n");
+        cout << "Vowel\n";
     }
     else
     {
-        printf("Consonant\n");
+        cout << "Consonant\n";
     }
     return 0;
 }

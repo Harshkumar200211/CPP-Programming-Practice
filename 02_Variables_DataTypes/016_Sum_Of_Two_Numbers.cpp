@@ -1,11 +1,13 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 
 int main()
 {
     int a,b,sum;
-    printf("Enter two numbers: ");
-    scanf("%d%d",&a,&b);
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
     sum=a+b;
-    printf("Sum=%d\n",sum);
+    cout << "Sum=" << sum << "\n";
     return 0;
 }

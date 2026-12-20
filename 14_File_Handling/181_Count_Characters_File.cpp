@@ -1,4 +1,6 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     FILE*fp=fopen("sample.txt","r");
@@ -13,6 +15,6 @@ int main()
         count++;
     }
     fclose(fp);
-    printf("Characters=%ld\n",count);
+    cout << "Characters=" << count << "\n";
     return 0;
 }

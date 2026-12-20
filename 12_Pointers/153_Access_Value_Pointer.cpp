@@ -1,10 +1,12 @@
-#include<stdio.h>
+#include <iostream>
+#include <cstdio>
+using namespace std;
 int main()
 {
     int n=75;
     int*p=&n;
-    printf("Before=%d\n",*p);
+    cout << "Before=" << *p << "\n";
     *p=90;
-    printf("After=%d\n",n);
+    cout << "After=" << n << "\n";
     return 0;
 }
