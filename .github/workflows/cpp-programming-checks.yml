@@ -1,0 +1,39 @@
+name: C++ Programming Repository Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cpp-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compile:
+    name: Compile all C++17 teaching programs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Install G++
+        run: sudo apt-get update && sudo apt-get install -y g++
+      - name: Compile every C++ source independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -d '' sources < <(find . -type f -name '*.cpp' -not -path './.git/*' -not -path '*/Build/*' -print0 | sort -z)
+          if [ "${#sources[@]}" -ne 220 ]; then
+            echo "Expected exactly 220 C++ programs; found ${#sources[@]}."
+            exit 1
+          fi
+          mkdir -p /tmp/cpp-practice-build
+          for index in "${!sources[@]}"; do
+            g++ -std=c++17 -Wall -Wextra -Werror "${sources[$index]}" -o "/tmp/cpp-practice-build/program-${index}"
+          done
+          echo "Successfully compiled all ${#sources[@]} C++17 programs with strict warnings."
